@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.9.0",
-  "apkUrl": "wrxdash-0.9.0.apk",
-  "sha256": "3b2cf6feb88d75ddd95f5baa96c45adb4fe2c072b8a4af9d3c0750ae5654a956",
-  "notes": "Dongle Bluetooth (iCar Pro) y pantalla de Configuracion"
+  "versionCode": 12,
+  "versionName": "0.9.1",
+  "apkUrl": "wrxdash-0.9.1.apk",
+  "sha256": "e320b4868ad40bfbfc88f06209a6dde9bd09c135b0b94cdaec447f5ae651e8f8",
+  "notes": "Velocimetro al inicio, turbo en modo deportivo, acelerador corregido, diagnostico de internet y Spotify"
 }
