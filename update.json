@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.9.1",
-  "apkUrl": "wrxdash-0.9.1.apk",
-  "sha256": "e320b4868ad40bfbfc88f06209a6dde9bd09c135b0b94cdaec447f5ae651e8f8",
-  "notes": "Velocimetro al inicio, turbo en modo deportivo, acelerador corregido, diagnostico de internet y Spotify"
+  "versionCode": 13,
+  "versionName": "0.10.0",
+  "apkUrl": "wrxdash-0.10.0.apk",
+  "sha256": "128522e78f4576f99bc0f95e67bcd60a6372a181e7782de60b39634036c94fa0",
+  "notes": "Knock por protocolo Subaru (experimental), temperatura de aceite, espia del bus"
 }
