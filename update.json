@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.8.1",
-  "apkUrl": "wrxdash-0.8.1.apk",
-  "sha256": "64a0e3712e26d20796455d548fc73fdba78f52bb760241110514dba00800c19e",
-  "notes": "Mapa con clave de Google, Spotify conectado, actualizaciones por internet"
+  "versionCode": 11,
+  "versionName": "0.9.0",
+  "apkUrl": "wrxdash-0.9.0.apk",
+  "sha256": "3b2cf6feb88d75ddd95f5baa96c45adb4fe2c072b8a4af9d3c0750ae5654a956",
+  "notes": "Dongle Bluetooth (iCar Pro) y pantalla de Configuracion"
 }
