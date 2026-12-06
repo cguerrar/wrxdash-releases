@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.10.6",
-  "apkUrl": "wrxdash-0.10.6.apk",
-  "sha256": "8ff9a8eb2d169caf18526eaff42563249719ec0198466d1a36ca34e58a8a8561",
-  "notes": "La app trae la musica de Spotify a la radio cuando suena en otro aparato"
+  "versionCode": 20,
+  "versionName": "0.11.0",
+  "apkUrl": "wrxdash-0.11.0.apk",
+  "sha256": "55289373464aaf484f0a4e7fdaf05f5f788f0268ce123e9772b3c816f3151c91",
+  "notes": "Freno de mano, luces altas y aceite leidos del auto; asistente del bus mas preciso"
 }
