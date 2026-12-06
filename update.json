@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.10.0",
-  "apkUrl": "wrxdash-0.10.0.apk",
-  "sha256": "128522e78f4576f99bc0f95e67bcd60a6372a181e7782de60b39634036c94fa0",
-  "notes": "Knock por protocolo Subaru (experimental), temperatura de aceite, espia del bus"
+  "versionCode": 14,
+  "versionName": "0.10.1",
+  "apkUrl": "wrxdash-0.10.1.apk",
+  "sha256": "a774c75b5f54ca2074c59503dbefd03300e787d47161958006301ad67d98fae4",
+  "notes": "Reconexion del dongle, plan B para ver lo que suena, prueba real de internet"
 }
