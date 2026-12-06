@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.12.0",
-  "apkUrl": "wrxdash-0.12.0.apk",
-  "sha256": "fee70aa3ab9f4b3f04233301af631002bfd7e04ab830669751443024aa73ca34",
-  "notes": "Pantalla Auto: infografia del auto con luces, aceite, freno de mano, agua, turbo y motor"
+  "versionCode": 22,
+  "versionName": "0.12.1",
+  "apkUrl": "wrxdash-0.12.1.apk",
+  "sha256": "f02f87e9925874c93afa92eb6929c54cff540ba199e2c78a0ced1e40a1e17119",
+  "notes": "Auto dibujado como WRX gris; grabadora del bus para descubrir mas datos"
 }
