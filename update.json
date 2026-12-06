@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.10.3",
-  "apkUrl": "wrxdash-0.10.3.apk",
-  "sha256": "15774315d31de2b045f1cdeaa28320eaedf0ca53d5cd97351a8bede630d8e0f4",
-  "notes": "Knock falso corregido, espia del bus sin ruido, boton Actualizar la app"
+  "versionCode": 17,
+  "versionName": "0.10.4",
+  "apkUrl": "wrxdash-0.10.4.apk",
+  "sha256": "2b2d1575f70ff8d964d0789ac766c6d30c80fd423a890ea5ecd0dcf082bf11fd",
+  "notes": "Asistente del bus paso a paso, knock falso corregido, boton Actualizar la app"
 }
