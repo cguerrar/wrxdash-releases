@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.10.1",
-  "apkUrl": "wrxdash-0.10.1.apk",
-  "sha256": "a774c75b5f54ca2074c59503dbefd03300e787d47161958006301ad67d98fae4",
-  "notes": "Reconexion del dongle, plan B para ver lo que suena, prueba real de internet"
+  "versionCode": 15,
+  "versionName": "0.10.2",
+  "apkUrl": "wrxdash-0.10.2.apk",
+  "sha256": "11853e112d86a74480602056f67687bad4161bcede93927b2d97b65d77d455c9",
+  "notes": "Boton Actualizar la app, reconexion del dongle, plan B para ver lo que suena"
 }
