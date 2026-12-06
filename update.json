@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.11.0",
-  "apkUrl": "wrxdash-0.11.0.apk",
-  "sha256": "55289373464aaf484f0a4e7fdaf05f5f788f0268ce123e9772b3c816f3151c91",
-  "notes": "Freno de mano, luces altas y aceite leidos del auto; asistente del bus mas preciso"
+  "versionCode": 21,
+  "versionName": "0.12.0",
+  "apkUrl": "wrxdash-0.12.0.apk",
+  "sha256": "fee70aa3ab9f4b3f04233301af631002bfd7e04ab830669751443024aa73ca34",
+  "notes": "Pantalla Auto: infografia del auto con luces, aceite, freno de mano, agua, turbo y motor"
 }
