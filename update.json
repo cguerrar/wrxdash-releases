@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.10.5",
-  "apkUrl": "wrxdash-0.10.5.apk",
-  "sha256": "0d7ce22a900fd2d887a4636d9d5aeeaf5a288dd7d3ccf48c402cdb31c94dd865",
-  "notes": "Boton Actualizar con pantalla propia, Spotify por API web con tus playlists, asistente del bus"
+  "versionCode": 19,
+  "versionName": "0.10.6",
+  "apkUrl": "wrxdash-0.10.6.apk",
+  "sha256": "8ff9a8eb2d169caf18526eaff42563249719ec0198466d1a36ca34e58a8a8561",
+  "notes": "La app trae la musica de Spotify a la radio cuando suena en otro aparato"
 }
