@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.10.2",
-  "apkUrl": "wrxdash-0.10.2.apk",
-  "sha256": "11853e112d86a74480602056f67687bad4161bcede93927b2d97b65d77d455c9",
-  "notes": "Boton Actualizar la app, reconexion del dongle, plan B para ver lo que suena"
+  "versionCode": 16,
+  "versionName": "0.10.3",
+  "apkUrl": "wrxdash-0.10.3.apk",
+  "sha256": "15774315d31de2b045f1cdeaa28320eaedf0ca53d5cd97351a8bede630d8e0f4",
+  "notes": "Knock falso corregido, espia del bus sin ruido, boton Actualizar la app"
 }
