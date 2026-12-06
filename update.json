@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.12.1",
-  "apkUrl": "wrxdash-0.12.1.apk",
-  "sha256": "f02f87e9925874c93afa92eb6929c54cff540ba199e2c78a0ced1e40a1e17119",
-  "notes": "Auto dibujado como WRX gris; grabadora del bus para descubrir mas datos"
+  "versionCode": 23,
+  "versionName": "0.12.2",
+  "apkUrl": "wrxdash-0.12.2.apk",
+  "sha256": "54c1b71c2128777970dcebfb71ba1eb522951da4d1dc2b4e9ae43d14e4373fd1",
+  "notes": "Pantalla Auto con la foto de tu WRX y tarjetas mas finas"
 }
