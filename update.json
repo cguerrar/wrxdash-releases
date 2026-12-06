@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.10.4",
-  "apkUrl": "wrxdash-0.10.4.apk",
-  "sha256": "2b2d1575f70ff8d964d0789ac766c6d30c80fd423a890ea5ecd0dcf082bf11fd",
-  "notes": "Asistente del bus paso a paso, knock falso corregido, boton Actualizar la app"
+  "versionCode": 18,
+  "versionName": "0.10.5",
+  "apkUrl": "wrxdash-0.10.5.apk",
+  "sha256": "0d7ce22a900fd2d887a4636d9d5aeeaf5a288dd7d3ccf48c402cdb31c94dd865",
+  "notes": "Boton Actualizar con pantalla propia, Spotify por API web con tus playlists, asistente del bus"
 }
