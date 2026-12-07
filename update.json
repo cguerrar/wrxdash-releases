@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "0.20.0",
-  "apkUrl": "wrxdash-0.20.0.apk",
-  "sha256": "efabf75eba32d096a2d9d257cc4df69865c38216d764c630d44a888b36a2599e",
-  "notes": "Claudio mas rapido: ordenes simples al instante, oido de Google y tiempos en pantalla"
+  "versionCode": 41,
+  "versionName": "0.20.1",
+  "apkUrl": "wrxdash-0.20.1.apk",
+  "sha256": "f24074ae39c407e779c3a7cf883db7fb404c5fd0f61fe333f65ec3bfb9ca8659",
+  "notes": "Claudio ya no se cierra solo cuando esta en pantalla"
 }
