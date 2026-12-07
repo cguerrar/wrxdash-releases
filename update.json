@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.18.3",
-  "apkUrl": "wrxdash-0.18.3.apk",
-  "sha256": "a2b9ebfcd45688df77a50e87460da33220ee5f4472ea8d8c3738cb0c58f4cda3",
-  "notes": "Claudio se activa con un codigo de 14 digitos, mas facil de escribir"
+  "versionCode": 37,
+  "versionName": "0.18.4",
+  "apkUrl": "wrxdash-0.18.4.apk",
+  "sha256": "af2d5853e99e9e69f4de9569a3095ab76775d471c854732a0b0477739658947a",
+  "notes": "Claudio escucha sin la app de Google: entiende la voz dentro de la radio"
 }
