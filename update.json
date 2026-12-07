@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.19.0",
-  "apkUrl": "wrxdash-0.19.0.apk",
-  "sha256": "2a2f4b08659272c5fde5d7fc54857fefdfa61c2ee1c7e7bdec91f7802b7dbcb5",
-  "notes": "Claudio con voz natural de hombre, generada dentro de la radio"
+  "versionCode": 39,
+  "versionName": "0.19.1",
+  "apkUrl": "wrxdash-0.19.1.apk",
+  "sha256": "42836b3a0c788fe2b79f0823e2a2f7e43b730e6d4150e9beea752183f3ef3e1f",
+  "notes": "Claudio con voz neutra de hombre de Google; sin internet usa la voz de la radio"
 }
