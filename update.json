@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "0.12.4",
-  "apkUrl": "wrxdash-0.12.4.apk",
-  "sha256": "2f21d0160d7189ed9205628ffb222b1abde8bf9f6b16b1bf009304c25f165718",
-  "notes": "Pantalla Auto con ilustracion nueva del WRX"
+  "versionCode": 26,
+  "versionName": "0.13.0",
+  "apkUrl": "wrxdash-0.13.0.apk",
+  "sha256": "ac98b0471f221029a39cf2ae58640ac25504e130b9b3c62274c22d11ff1e464e",
+  "notes": "Spotify se despierta solo, boton de favoritos, Tus me gusta en la biblioteca"
 }
