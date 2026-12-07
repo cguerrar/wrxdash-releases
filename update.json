@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.14.2",
-  "apkUrl": "wrxdash-0.14.2.apk",
-  "sha256": "3d0d61ac54fbd5f0ae11a9394b72e6319295acf7010f6c525537d7e7d19b350d",
-  "notes": "Ecualizador de 10 bandas activo, con curva de respuesta"
+  "versionCode": 30,
+  "versionName": "0.15.0",
+  "apkUrl": "wrxdash-0.15.0.apk",
+  "sha256": "39f4331c8d2108debbf3e85b5e6c762460097226b9df884134b4470cfeea03e9",
+  "notes": "Ecualizador avanzado: loudness, graves dinamicos, compresor de ruta y nivel segun velocidad"
 }
