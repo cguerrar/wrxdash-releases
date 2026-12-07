@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "0.19.1",
-  "apkUrl": "wrxdash-0.19.1.apk",
-  "sha256": "42836b3a0c788fe2b79f0823e2a2f7e43b730e6d4150e9beea752183f3ef3e1f",
-  "notes": "Claudio con voz neutra de hombre de Google; sin internet usa la voz de la radio"
+  "versionCode": 40,
+  "versionName": "0.20.0",
+  "apkUrl": "wrxdash-0.20.0.apk",
+  "sha256": "efabf75eba32d096a2d9d257cc4df69865c38216d764c630d44a888b36a2599e",
+  "notes": "Claudio mas rapido: ordenes simples al instante, oido de Google y tiempos en pantalla"
 }
