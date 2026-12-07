@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "0.14.0",
-  "apkUrl": "wrxdash-0.14.0.apk",
-  "sha256": "dcd1f3537fc878c33edcc0fe57cdff0ceeb9011bc443234102bd09872d0c9df5",
-  "notes": "Ecualizador nuevo de 10 bandas con preamplificador y limitador"
+  "versionCode": 28,
+  "versionName": "0.14.1",
+  "apkUrl": "wrxdash-0.14.1.apk",
+  "sha256": "0be39e363628f544e4f8a6d9dcb2f3b77805bb88be1343e2d49a759effee06f6",
+  "notes": "Sonido puro por defecto: la app ya no procesa el audio salvo que lo actives"
 }
