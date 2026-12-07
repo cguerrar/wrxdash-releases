@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.13.0",
-  "apkUrl": "wrxdash-0.13.0.apk",
-  "sha256": "ac98b0471f221029a39cf2ae58640ac25504e130b9b3c62274c22d11ff1e464e",
-  "notes": "Spotify se despierta solo, boton de favoritos, Tus me gusta en la biblioteca"
+  "versionCode": 27,
+  "versionName": "0.14.0",
+  "apkUrl": "wrxdash-0.14.0.apk",
+  "sha256": "dcd1f3537fc878c33edcc0fe57cdff0ceeb9011bc443234102bd09872d0c9df5",
+  "notes": "Ecualizador nuevo de 10 bandas con preamplificador y limitador"
 }
