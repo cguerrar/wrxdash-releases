@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.18.0",
-  "apkUrl": "wrxdash-0.18.0.apk",
-  "sha256": "b5264e66b65453ed3d56eacc6c0fa19fb6199ad8d1bd2459c1da5449e7ad60e0",
-  "notes": "Claudio maneja todo: guia por voz giro a giro, busca musica, ecualizador, diagnostico y recuerda conversaciones"
+  "versionCode": 34,
+  "versionName": "0.18.1",
+  "apkUrl": "wrxdash-0.18.1.apk",
+  "sha256": "0c6e079bf8b86f11baf0915a6f5f9e23ae5c8e1b162513594b09148a6265e350",
+  "notes": "Claudio se activa desde la radio con una frase, sin computador"
 }
