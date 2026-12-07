@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "0.18.2",
-  "apkUrl": "wrxdash-0.18.2.apk",
-  "sha256": "7e345cdd8d761ef3fff5b46f62d08023e22302269aaf2cf255bbaf29dd7540f4",
-  "notes": "Revision general del asistente Claudio y del mapa"
+  "versionCode": 36,
+  "versionName": "0.18.3",
+  "apkUrl": "wrxdash-0.18.3.apk",
+  "sha256": "a2b9ebfcd45688df77a50e87460da33220ee5f4472ea8d8c3738cb0c58f4cda3",
+  "notes": "Claudio se activa con un codigo de 14 digitos, mas facil de escribir"
 }
