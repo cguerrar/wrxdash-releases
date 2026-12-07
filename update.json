@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "0.15.0",
-  "apkUrl": "wrxdash-0.15.0.apk",
-  "sha256": "39f4331c8d2108debbf3e85b5e6c762460097226b9df884134b4470cfeea03e9",
-  "notes": "Ecualizador avanzado: loudness, graves dinamicos, compresor de ruta y nivel segun velocidad"
+  "versionCode": 31,
+  "versionName": "0.16.0",
+  "apkUrl": "wrxdash-0.16.0.apk",
+  "sha256": "90464f63cfe002d5d4657b32fd6225f7d158079f7541ed93b64113925b6cac9d",
+  "notes": "Asistente de voz con ojos ambar: musica, mapa con ruta, pantallas, auto y memoria"
 }
