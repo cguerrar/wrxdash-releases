@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.18.1",
-  "apkUrl": "wrxdash-0.18.1.apk",
-  "sha256": "0c6e079bf8b86f11baf0915a6f5f9e23ae5c8e1b162513594b09148a6265e350",
-  "notes": "Claudio se activa desde la radio con una frase, sin computador"
+  "versionCode": 35,
+  "versionName": "0.18.2",
+  "apkUrl": "wrxdash-0.18.2.apk",
+  "sha256": "7e345cdd8d761ef3fff5b46f62d08023e22302269aaf2cf255bbaf29dd7540f4",
+  "notes": "Revision general del asistente Claudio y del mapa"
 }
