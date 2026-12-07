@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.16.0",
-  "apkUrl": "wrxdash-0.16.0.apk",
-  "sha256": "90464f63cfe002d5d4657b32fd6225f7d158079f7541ed93b64113925b6cac9d",
-  "notes": "Asistente de voz con ojos ambar: musica, mapa con ruta, pantallas, auto y memoria"
+  "versionCode": 32,
+  "versionName": "0.17.0",
+  "apkUrl": "wrxdash-0.17.0.apk",
+  "sha256": "842d66cae469ccdac251789cc36e9a3e4bca3c07d15190e9e123d48a4171d54e",
+  "notes": "Asistente Claudio: palabra clave oye Claudio, voz, musica, mapa con ruta y memoria"
 }
