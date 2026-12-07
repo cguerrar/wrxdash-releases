@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "0.18.4",
-  "apkUrl": "wrxdash-0.18.4.apk",
-  "sha256": "af2d5853e99e9e69f4de9569a3095ab76775d471c854732a0b0477739658947a",
-  "notes": "Claudio escucha sin la app de Google: entiende la voz dentro de la radio"
+  "versionCode": 38,
+  "versionName": "0.19.0",
+  "apkUrl": "wrxdash-0.19.0.apk",
+  "sha256": "2a2f4b08659272c5fde5d7fc54857fefdfa61c2ee1c7e7bdec91f7802b7dbcb5",
+  "notes": "Claudio con voz natural de hombre, generada dentro de la radio"
 }
