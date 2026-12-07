@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.17.0",
-  "apkUrl": "wrxdash-0.17.0.apk",
-  "sha256": "842d66cae469ccdac251789cc36e9a3e4bca3c07d15190e9e123d48a4171d54e",
-  "notes": "Asistente Claudio: palabra clave oye Claudio, voz, musica, mapa con ruta y memoria"
+  "versionCode": 33,
+  "versionName": "0.18.0",
+  "apkUrl": "wrxdash-0.18.0.apk",
+  "sha256": "b5264e66b65453ed3d56eacc6c0fa19fb6199ad8d1bd2459c1da5449e7ad60e0",
+  "notes": "Claudio maneja todo: guia por voz giro a giro, busca musica, ecualizador, diagnostico y recuerda conversaciones"
 }
