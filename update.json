@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "0.30.0",
-  "apkUrl": "wrxdash-0.30.0.apk",
-  "sha256": "9b6e2de96dfd8ea24f067faff51f8604726ad8a4d5b10e10f5bc7ced02b17611",
-  "notes": "Claudio más autónomo: agenda propia (recordatorios por hora, al encender el auto o al llegar a un lugar), abre cualquier app y ajustes. Ecualizador segmentado en ámbar."
+  "versionCode": 58,
+  "versionName": "0.31.0",
+  "apkUrl": "wrxdash-0.31.0.apk",
+  "sha256": "592ed0a078d867843f4844e418158a38ec012f5098fc62ff15e8e34702e2c2de",
+  "notes": "Con los ojos en pantalla Claudio escucha directo, sin llamarlo. Ya no se escucha a sí mismo, sin tiempos en pantalla, espera al dongle antes de rendirse."
 }
