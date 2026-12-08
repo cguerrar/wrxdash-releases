@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "0.27.0",
-  "apkUrl": "wrxdash-0.27.0.apk",
-  "sha256": "cd17fb41210edd2ccecd03463e37adf154b0a36bd26d5ceee2f0164cd7158881",
-  "notes": "Auto completo: puertas, cinturon, luces, marcha, consumo y autonomia, fuerzas G y frenos, DAM y knock"
+  "versionCode": 53,
+  "versionName": "0.27.1",
+  "apkUrl": "wrxdash-0.27.1.apk",
+  "sha256": "677f2d5a4c02404436afbe6093fc0df0dfd55f672cefe554a228402cedd2c641",
+  "notes": "El dongle lee seguido solo lo que muestra la pantalla: todo responde mas rapido"
 }
