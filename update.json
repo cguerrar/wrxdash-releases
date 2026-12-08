@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "0.31.0",
-  "apkUrl": "wrxdash-0.31.0.apk",
-  "sha256": "592ed0a078d867843f4844e418158a38ec012f5098fc62ff15e8e34702e2c2de",
-  "notes": "Con los ojos en pantalla Claudio escucha directo, sin llamarlo. Ya no se escucha a sí mismo, sin tiempos en pantalla, espera al dongle antes de rendirse."
+  "versionCode": 59,
+  "versionName": "0.32.0",
+  "apkUrl": "wrxdash-0.32.0.apk",
+  "sha256": "ea052d575991203564cac32a5bb49e3feb65aa1558084f1d58a43e663bde5275",
+  "notes": "Claudio más rápido: la voz se sube comprimida, las frases cortas suenan al instante y más órdenes de música se ejecutan directo. Escucha directo con los ojos en pantalla."
 }
