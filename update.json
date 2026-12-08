@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "0.26.0",
-  "apkUrl": "wrxdash-0.26.0.apk",
-  "sha256": "0e7ad51c0d1c0741b289f3597a270381781f5d18f67b5777fd6c7bd299027034",
+  "versionCode": 51,
+  "versionName": "0.26.1",
+  "apkUrl": "wrxdash-0.26.1.apk",
+  "sha256": "779b4a7d501244e74eabbfbe352298ade91ae7167cab4a534ab1e90ee43bd20a",
   "notes": "Navegacion con rutas y busqueda de Google: tiempos con trafico e indicaciones en espanol latino"
 }
