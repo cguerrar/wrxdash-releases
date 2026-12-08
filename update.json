@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "0.23.1",
-  "apkUrl": "wrxdash-0.23.1.apk",
-  "sha256": "c822f92dac4e3ede50937474b8512079557e8efb1a0ac74ca3f3ebb5074f13b8",
-  "notes": "Claudio mas rapido y conversador, voz que parte antes, mapa con busqueda y rutas, Spotify elige la radio hablando"
+  "versionCode": 47,
+  "versionName": "0.24.0",
+  "apkUrl": "wrxdash-0.24.0.apk",
+  "sha256": "1cbdc2c53b33e41fbe8107eb2d7221a83ca046f8779cad976d8e192e37c28a1f",
+  "notes": "Claudio empieza a hablar con la primera frase mientras Claude sigue escribiendo; menos esperas en cada etapa"
 }
