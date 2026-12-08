@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "0.28.0",
-  "apkUrl": "wrxdash-0.28.0.apk",
-  "sha256": "0ca11f254b0007ad9c3d0ecafb57909cfed2f02970b93e087d06eb7498206415",
-  "notes": "Claudio copiloto: avisa por su cuenta de velocidad, temperaturas, picado, bencina, check engine y cansancio"
+  "versionCode": 55,
+  "versionName": "0.29.0",
+  "apkUrl": "wrxdash-0.29.0.apk",
+  "sha256": "c679baec54b456905014a6c73c9569e324d29ba0b22fbcd3dc09861bd28fe9b8",
+  "notes": "Ecualizador gráfico nuevo: barras segmentadas en ámbar, 10 bandas de 31 Hz a 16 kHz, escala ±10 dB"
 }
