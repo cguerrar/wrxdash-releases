@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "0.21.0",
-  "apkUrl": "wrxdash-0.21.0.apk",
-  "sha256": "b17e9112853c10d6db8484c43346621d8295e18540b74a34f8215ea0f2d57b65",
-  "notes": "Claudio: oido corregido, menos datos con mala senal y prueba completa en pantalla"
+  "versionCode": 43,
+  "versionName": "0.21.1",
+  "apkUrl": "wrxdash-0.21.1.apk",
+  "sha256": "f293bcf1cfb56b931db1195df82c9a748a1118ab48cd24f06b45798e8bf4a46a",
+  "notes": "Claudio: ganancia automatica del microfono"
 }
