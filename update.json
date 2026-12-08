@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.24.1",
-  "apkUrl": "wrxdash-0.24.1.apk",
-  "sha256": "7a8c41ebdc7e44c66e3033f1ff43997ebd1f153a324e38301df3528f326c9337",
-  "notes": "Claudio mas rapido y abre pantallas con cualquier forma de pedirlo"
+  "versionCode": 49,
+  "versionName": "0.25.0",
+  "apkUrl": "wrxdash-0.25.0.apk",
+  "sha256": "bb6232c3b85a110ef93efa04e09943986ea1951c162760022d7692d57cfaf47d",
+  "notes": "Navegacion giro a giro nueva: flecha y distancia, hora de llegada, rutas alternativas, paradas, busqueda cercana y control completo por Claudio"
 }
