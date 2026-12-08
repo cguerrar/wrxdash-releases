@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "0.34.2",
-  "apkUrl": "wrxdash-0.34.2.apk",
-  "sha256": "84bbfc4d7982dad84b5d9c8d654f8b0193ad2c47d9510dc1517559c428477143",
-  "notes": "Claudio responde antes con el auto andando: ya no espera 12 segundos para notar que terminaste de hablar."
+  "versionCode": 65,
+  "versionName": "0.34.3",
+  "apkUrl": "wrxdash-0.34.3.apk",
+  "sha256": "6fb6db29864774f553e61422288e7ec6c95e597b74bbe13c194bc9c9bd9b1d96",
+  "notes": "Claudio responde antes con el auto andando. El dongle aguanta más lecturas perdidas antes de reconectar y el registro anota por qué se cae."
 }
