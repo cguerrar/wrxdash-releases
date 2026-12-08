@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "0.36.0",
-  "apkUrl": "wrxdash-0.36.0.apk",
-  "sha256": "2ac64d96e742b41cf224fc449d591f40c5eb8ba53df263c225bd3d6dc26e29f2",
-  "notes": "Ojos chicos de Claudio en cada pantalla: tócalos para que deje de escuchar o vuelva a escuchar. El aviso de DAM ya no se repite."
+  "versionCode": 70,
+  "versionName": "0.36.1",
+  "apkUrl": "wrxdash-0.36.1.apk",
+  "sha256": "5a00161b9001b53ad2642dec923f7da17d389f4977f377fbb33e82641fe082a2",
+  "notes": "Prueba para ubicar el knock en esta ECU: lee su memoria (solo lectura) y lo anota en el registro. Incluye los ojos chicos y el aviso de DAM sin repeticiones."
 }
