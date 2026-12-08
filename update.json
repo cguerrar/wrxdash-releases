@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "0.26.1",
-  "apkUrl": "wrxdash-0.26.1.apk",
-  "sha256": "779b4a7d501244e74eabbfbe352298ade91ae7167cab4a534ab1e90ee43bd20a",
-  "notes": "Navegacion con rutas y busqueda de Google: tiempos con trafico e indicaciones en espanol latino"
+  "versionCode": 52,
+  "versionName": "0.27.0",
+  "apkUrl": "wrxdash-0.27.0.apk",
+  "sha256": "cd17fb41210edd2ccecd03463e37adf154b0a36bd26d5ceee2f0164cd7158881",
+  "notes": "Auto completo: puertas, cinturon, luces, marcha, consumo y autonomia, fuerzas G y frenos, DAM y knock"
 }
