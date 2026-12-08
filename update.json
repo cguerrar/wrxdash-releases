@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "0.35.0",
-  "apkUrl": "wrxdash-0.35.0.apk",
-  "sha256": "dcbeacd6102763881716909bf175d3c6faf90e23a50eb45689434b406139c904",
-  "notes": "Claudio ya no corta la frase: detecta el final por las palabras, no por el volumen. La música se pausa mientras escucha y habla."
+  "versionCode": 67,
+  "versionName": "0.35.1",
+  "apkUrl": "wrxdash-0.35.1.apk",
+  "sha256": "828186a6a622335a3caef8fed5890f1874469db11a7bbf03c28de294ad35a5ed",
+  "notes": "Claudio responde un poco antes al terminar de hablar y no espera de más cuando no le contestas una pregunta."
 }
