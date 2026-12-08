@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "0.34.3",
-  "apkUrl": "wrxdash-0.34.3.apk",
-  "sha256": "6fb6db29864774f553e61422288e7ec6c95e597b74bbe13c194bc9c9bd9b1d96",
-  "notes": "Claudio responde antes con el auto andando. El dongle aguanta más lecturas perdidas antes de reconectar y el registro anota por qué se cae."
+  "versionCode": 66,
+  "versionName": "0.35.0",
+  "apkUrl": "wrxdash-0.35.0.apk",
+  "sha256": "dcbeacd6102763881716909bf175d3c6faf90e23a50eb45689434b406139c904",
+  "notes": "Claudio ya no corta la frase: detecta el final por las palabras, no por el volumen. La música se pausa mientras escucha y habla."
 }
