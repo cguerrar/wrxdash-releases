@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "0.33.1",
-  "apkUrl": "wrxdash-0.33.1.apk",
-  "sha256": "d6d93b09e8fdf7f90183a2c48f7a1945ac7211efa84766f20926ea7da4217492",
-  "notes": "DAM en pantalla. Claudio corta bien con ruido de ruta, usa el oído de la radio si Google se demora y recupera la voz neutra al cambiar de red. El registro ahora detalla la red."
+  "versionCode": 62,
+  "versionName": "0.34.0",
+  "apkUrl": "wrxdash-0.34.0.apk",
+  "sha256": "7fd78bdc4d73e4e87366a4c1e8bbdab8ab970135ea1688da7a75134b7bf5ea73",
+  "notes": "Más rápido con el chip: la app evita el proxy del operador si puede. El oído atento ya no manda ruido a Google y corta mejor con el motor andando."
 }
