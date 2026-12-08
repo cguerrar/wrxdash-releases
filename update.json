@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "0.34.0",
-  "apkUrl": "wrxdash-0.34.0.apk",
-  "sha256": "7fd78bdc4d73e4e87366a4c1e8bbdab8ab970135ea1688da7a75134b7bf5ea73",
-  "notes": "Más rápido con el chip: la app evita el proxy del operador si puede. El oído atento ya no manda ruido a Google y corta mejor con el motor andando."
+  "versionCode": 63,
+  "versionName": "0.34.1",
+  "apkUrl": "wrxdash-0.34.1.apk",
+  "sha256": "98bbfef971fafddaa4e7deb6a66634e11e550a48b8be15dbdab930c59ef80b67",
+  "notes": "Claudio ya no se activa solo en medio de una conversación: exige el llamado completo. La música se calla mientras escucha."
 }
