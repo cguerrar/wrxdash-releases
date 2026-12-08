@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "0.25.0",
-  "apkUrl": "wrxdash-0.25.0.apk",
-  "sha256": "bb6232c3b85a110ef93efa04e09943986ea1951c162760022d7692d57cfaf47d",
-  "notes": "Navegacion giro a giro nueva: flecha y distancia, hora de llegada, rutas alternativas, paradas, busqueda cercana y control completo por Claudio"
+  "versionCode": 50,
+  "versionName": "0.26.0",
+  "apkUrl": "wrxdash-0.26.0.apk",
+  "sha256": "0e7ad51c0d1c0741b289f3597a270381781f5d18f67b5777fd6c7bd299027034",
+  "notes": "Navegacion con rutas y busqueda de Google: tiempos con trafico e indicaciones en espanol latino"
 }
