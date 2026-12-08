@@ -1,7 +1,7 @@
 {
-  "versionCode": 71,
-  "versionName": "0.36.2",
-  "apkUrl": "wrxdash-0.36.2.apk",
-  "sha256": "9e1d3b251d781587037dcfbc8e926c6b4bd95306e58ff110406fe818d4222f37",
-  "notes": "Conversación de ida y vuelta: Claudio queda escuchando unos segundos después de hablar y luego se cierra solo. El envío del registro ahora tiene un servicio de respaldo."
+  "versionCode": 72,
+  "versionName": "0.36.3",
+  "apkUrl": "wrxdash-0.36.3.apk",
+  "sha256": "963d7f32dda972861af5da03d6fc969a77834f2a3dcab7c9b43407d8a313d44e",
+  "notes": "Claudio se cierra solo al terminar la conversación, ya no dice que no escuchó cuando sí oyó palabras, y conversa de ida y vuelta."
 }
