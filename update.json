@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "0.21.1",
-  "apkUrl": "wrxdash-0.21.1.apk",
-  "sha256": "f293bcf1cfb56b931db1195df82c9a748a1118ab48cd24f06b45798e8bf4a46a",
-  "notes": "Claudio: ganancia automatica del microfono"
+  "versionCode": 44,
+  "versionName": "0.22.0",
+  "apkUrl": "wrxdash-0.22.0.apk",
+  "sha256": "67d7f13bacc53dfa31bde72d0e57a25f253d312e6bce4d9eb64244cd0372e7d7",
+  "notes": "Registro completo que se envia cifrado para revisar problemas"
 }
