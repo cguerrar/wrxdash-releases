@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "0.23.0",
-  "apkUrl": "wrxdash-0.23.0.apk",
-  "sha256": "60df19f004c850f566166aca6ca71a7ece2aa355a0f7d91cb54ae292f2916276",
-  "notes": "Claudio mas rapido con internet lento, mas conversador y expresivo; mapa busca y calcula rutas"
+  "versionCode": 46,
+  "versionName": "0.23.1",
+  "apkUrl": "wrxdash-0.23.1.apk",
+  "sha256": "c822f92dac4e3ede50937474b8512079557e8efb1a0ac74ca3f3ebb5074f13b8",
+  "notes": "Claudio mas rapido y conversador, voz que parte antes, mapa con busqueda y rutas, Spotify elige la radio hablando"
 }
