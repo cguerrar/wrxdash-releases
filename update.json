@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "0.32.0",
-  "apkUrl": "wrxdash-0.32.0.apk",
-  "sha256": "ea052d575991203564cac32a5bb49e3feb65aa1558084f1d58a43e663bde5275",
-  "notes": "Claudio más rápido: la voz se sube comprimida, las frases cortas suenan al instante y más órdenes de música se ejecutan directo. Escucha directo con los ojos en pantalla."
+  "versionCode": 60,
+  "versionName": "0.33.0",
+  "apkUrl": "wrxdash-0.33.0.apk",
+  "sha256": "9d8136ff1a7a88dd7e9c54dcefda3e0df815a98c3dc28fd1839469bd551e6a57",
+  "notes": "DAM en pantalla. Claudio corta bien con ruido de ruta, usa el oído de la radio si Google se demora y recupera la voz neutra al cambiar de red. Escucha directo con los ojos en pantalla."
 }
