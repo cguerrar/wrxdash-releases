@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.22.0",
-  "apkUrl": "wrxdash-0.22.0.apk",
-  "sha256": "67d7f13bacc53dfa31bde72d0e57a25f253d312e6bce4d9eb64244cd0372e7d7",
-  "notes": "Registro completo que se envia cifrado para revisar problemas"
+  "versionCode": 45,
+  "versionName": "0.23.0",
+  "apkUrl": "wrxdash-0.23.0.apk",
+  "sha256": "60df19f004c850f566166aca6ca71a7ece2aa355a0f7d91cb54ae292f2916276",
+  "notes": "Claudio mas rapido con internet lento, mas conversador y expresivo; mapa busca y calcula rutas"
 }
