@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "0.36.3",
-  "apkUrl": "wrxdash-0.36.3.apk",
-  "sha256": "963d7f32dda972861af5da03d6fc969a77834f2a3dcab7c9b43407d8a313d44e",
-  "notes": "Claudio se cierra solo al terminar la conversación, ya no dice que no escuchó cuando sí oyó palabras, y conversa de ida y vuelta."
+  "versionCode": 73,
+  "versionName": "0.36.4",
+  "apkUrl": "wrxdash-0.36.4.apk",
+  "sha256": "3d0ed777a0120747287936e891d05b2cb6f20879164e2a5dc0452b221bc69ca9",
+  "notes": "Segundo intento de la prueba de knock: corrige el tiempo entre los dos cuadros de la orden. Incluye la conversación de ida y vuelta."
 }
