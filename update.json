@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "0.20.1",
-  "apkUrl": "wrxdash-0.20.1.apk",
-  "sha256": "f24074ae39c407e779c3a7cf883db7fb404c5fd0f61fe333f65ec3bfb9ca8659",
-  "notes": "Claudio ya no se cierra solo cuando esta en pantalla"
+  "versionCode": 42,
+  "versionName": "0.21.0",
+  "apkUrl": "wrxdash-0.21.0.apk",
+  "sha256": "b17e9112853c10d6db8484c43346621d8295e18540b74a34f8215ea0f2d57b65",
+  "notes": "Claudio: oido corregido, menos datos con mala senal y prueba completa en pantalla"
 }
