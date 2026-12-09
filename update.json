@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "0.47.2",
-  "apkUrl": "wrxdash-0.47.2.apk",
-  "sha256": "fc08b5ff0a75cca56c2230e18e31356b16e6291cfce3c3c8baa639425b8986cb",
-  "notes": "Los ojos de Claudio ya no tocan la brújula en la pantalla de guía."
+  "versionCode": 93,
+  "versionName": "0.48.0",
+  "apkUrl": "wrxdash-0.48.0.apk",
+  "sha256": "c8425a1527b4656c1904cd8dd0bea1fd6148c57aeda9c22335c713fd43b82b2a",
+  "notes": "Modo noche del mapa: se oscurece solo al ponerse el sol, en el mapa y en la guía. En Capas se puede dejar fijo de día o de noche."
 }
