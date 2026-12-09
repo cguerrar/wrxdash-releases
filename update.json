@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "0.45.3",
-  "apkUrl": "wrxdash-0.45.3.apk",
-  "sha256": "e854036cddcf0b35527c985a8869705e80c0aa8972646cc6b8738c714bec121f",
-  "notes": "Mapa más grande y definido, botón Capas (satélite, tráfico), cámara que se acerca en los giros, música en pausa durante los avisos y correcciones de la revisión de la guía."
+  "versionCode": 86,
+  "versionName": "0.45.4",
+  "apkUrl": "wrxdash-0.45.4.apk",
+  "sha256": "cfac845b6c182a9aced36ffc32c760d9e36bb14eb5c37da11d04b896d4c66780",
+  "notes": "Mapa principal más cerca, con edificios, y la flecha del auto más grande."
 }
