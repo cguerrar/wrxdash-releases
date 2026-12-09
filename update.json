@@ -1,7 +1,7 @@
 {
-  "versionCode": 88,
-  "versionName": "0.46.1",
-  "apkUrl": "wrxdash-0.46.1.apk",
-  "sha256": "49b5fa281b2fc8923a0ef0cbd78b217e2d5bc4d32e57ee70b26688e376cef93f",
-  "notes": "Guía: los carteles de Google ya no tapan medio mapa, la cámara se mantiene cerca también en carretera y los ojos de Claudio ya no tapan el límite de velocidad."
+  "versionCode": 89,
+  "versionName": "0.46.2",
+  "apkUrl": "wrxdash-0.46.2.apk",
+  "sha256": "f3d98f1fe85f39cffa85d8e433f740945774d7b2e12fd8b795fa6d0d05a52637",
+  "notes": "Los ojos de Claudio ya no tapan el cartel del giro, y el DAM bajo al encender ya no se avisa como falla."
 }
