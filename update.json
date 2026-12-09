@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "0.45.1",
-  "apkUrl": "wrxdash-0.45.1.apk",
-  "sha256": "04dd95b6bb868c97c1dc728aec4b178e4db519b2aeb222d80f2dc114ea35e61a",
-  "notes": "Mapa más grande y definido también fuera de la guía, botón Capas para elegir mapa normal, satélite o relieve y mostrar u ocultar el tráfico, y cámara que se acerca en los giros."
+  "versionCode": 84,
+  "versionName": "0.45.2",
+  "apkUrl": "wrxdash-0.45.2.apk",
+  "sha256": "42b7382e900d639ba363fc1c0bed8fb28ded31629ca16f60cfb36ded8f3f2e45",
+  "notes": "Mapa más grande y definido, botón Capas (satélite, tráfico), cámara que se acerca en los giros, y la música se detiene mientras se dice un aviso."
 }
