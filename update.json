@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "0.46.2",
-  "apkUrl": "wrxdash-0.46.2.apk",
-  "sha256": "f3d98f1fe85f39cffa85d8e433f740945774d7b2e12fd8b795fa6d0d05a52637",
-  "notes": "Los ojos de Claudio ya no tapan el cartel del giro, y el DAM bajo al encender ya no se avisa como falla."
+  "versionCode": 90,
+  "versionName": "0.47.0",
+  "apkUrl": "wrxdash-0.47.0.apk",
+  "sha256": "b6ce94f665914a99266f32ea33098ad995ae23eea741718457fb43343e174b76",
+  "notes": "Estanque corregido según el tablero, DAM sin alarmas, el botón Mapa vuelve siempre a la ruta en curso y el mapa va más liviano (edificios 3D opcionales en Capas)."
 }
