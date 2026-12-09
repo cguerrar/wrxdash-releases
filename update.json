@@ -1,7 +1,7 @@
 {
-  "versionCode": 80,
-  "versionName": "0.44.0",
-  "apkUrl": "wrxdash-0.44.0.apk",
-  "sha256": "e13cf148f5407fd1aaab147ecdab66fd0e1228ab021ed86a1ce68cf166cb58a5",
-  "notes": "Buscar destino: al ir escribiendo aparecen las coincidencias más cercanas, con su distancia, como en Google Maps."
+  "versionCode": 81,
+  "versionName": "0.44.1",
+  "apkUrl": "wrxdash-0.44.1.apk",
+  "sha256": "6333b4aa7d7bbcb04a9f57b5b230968de7ae485fce547677eb6d02ec57e77bce",
+  "notes": "Guía de Google: el silencio corta la voz al instante, la música se detiene mientras se dice un aviso, no se repite \"recalculando\", y el mapa se dibuja más grande."
 }
