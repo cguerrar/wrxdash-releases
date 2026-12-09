@@ -1,7 +1,7 @@
 {
-  "versionCode": 78,
-  "versionName": "0.43.0",
-  "apkUrl": "wrxdash-0.43.0.apk",
-  "sha256": "ff8222ff1f59958072f0faca933710f39949467a990ef2f293a690338f7aa6c1",
-  "notes": "Mapas revisados: las indicaciones de la guía de Google las dice Claudio, pantalla de destinos con casa y trabajo, y correcciones en las órdenes de voz del mapa."
+  "versionCode": 79,
+  "versionName": "0.43.1",
+  "apkUrl": "wrxdash-0.43.1.apk",
+  "sha256": "ba55d65bb6cb06c8117a456beb6f11f1781b5bd470844183f5b0ad520df831d3",
+  "notes": "Mapas, segunda revisión: la llegada se detecta aunque salgas de la pantalla de guía, los giros suenan a tiempo y sin repetirse, y pantalla de destinos con casa y trabajo."
 }
