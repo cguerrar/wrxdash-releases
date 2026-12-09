@@ -1,7 +1,7 @@
 {
-  "versionCode": 81,
-  "versionName": "0.44.1",
-  "apkUrl": "wrxdash-0.44.1.apk",
-  "sha256": "6333b4aa7d7bbcb04a9f57b5b230968de7ae485fce547677eb6d02ec57e77bce",
-  "notes": "Guía de Google: el silencio corta la voz al instante, la música se detiene mientras se dice un aviso, no se repite \"recalculando\", y el mapa se dibuja más grande."
+  "versionCode": 82,
+  "versionName": "0.45.0",
+  "apkUrl": "wrxdash-0.45.0.apk",
+  "sha256": "3dde8d62b61e1f939044e2b2068d11007672debdcd1e14d76fb303f9d2aa8491",
+  "notes": "Mapa de la guía más grande y definido, con la cámara que se acerca al llegar a un giro. Incluye las correcciones de voz y música del primer viaje."
 }
