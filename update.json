@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "0.47.1",
-  "apkUrl": "wrxdash-0.47.1.apk",
-  "sha256": "43331b960210533364d0636d462011b217b130f5299487eeb7d1381e66b569fd",
-  "notes": "Mapa más liviano (sin edificios 3D), estanque corregido según el tablero, DAM sin alarmas y un medidor de fluidez del mapa en el registro."
+  "versionCode": 92,
+  "versionName": "0.47.2",
+  "apkUrl": "wrxdash-0.47.2.apk",
+  "sha256": "fc08b5ff0a75cca56c2230e18e31356b16e6291cfce3c3c8baa639425b8986cb",
+  "notes": "Los ojos de Claudio ya no tocan la brújula en la pantalla de guía."
 }
