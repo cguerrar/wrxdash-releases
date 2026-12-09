@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "0.40.1",
-  "apkUrl": "wrxdash-0.40.1.apk",
-  "sha256": "d71a952b90b8e590ddbefbc4fbc16f723de408960fb96cfdd30a59613726f642",
-  "notes": "El aviso del DAM ya no se repite al encender el auto. Se retira la prueba de knock, que este dongle no logra hacer."
+  "versionCode": 76,
+  "versionName": "0.41.0",
+  "apkUrl": "wrxdash-0.41.0.apk",
+  "sha256": "7a0b20f3c41eab18ce325fe42ab6950c9959a5fb1e0a263942e634552675ef2a",
+  "notes": "Salud del motor en Auto > Códigos de falla: corrección de mezcla, avance de encendido y sonda. Claudio avisa si la mezcla se sale de rango."
 }
