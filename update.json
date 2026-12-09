@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "0.42.0",
-  "apkUrl": "wrxdash-0.42.0.apk",
-  "sha256": "b759b76268d393c898148909b28dbd374bc584fc94b09711168d66b306becf41",
-  "notes": "Mapa: nueva pantalla de destinos con casa, trabajo, últimos destinos y lugares cercanos. Incluye la salud del motor en Códigos de falla."
+  "versionCode": 78,
+  "versionName": "0.43.0",
+  "apkUrl": "wrxdash-0.43.0.apk",
+  "sha256": "ff8222ff1f59958072f0faca933710f39949467a990ef2f293a690338f7aa6c1",
+  "notes": "Mapas revisados: las indicaciones de la guía de Google las dice Claudio, pantalla de destinos con casa y trabajo, y correcciones en las órdenes de voz del mapa."
 }
