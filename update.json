@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "0.47.0",
-  "apkUrl": "wrxdash-0.47.0.apk",
-  "sha256": "b6ce94f665914a99266f32ea33098ad995ae23eea741718457fb43343e174b76",
-  "notes": "Estanque corregido según el tablero, DAM sin alarmas, el botón Mapa vuelve siempre a la ruta en curso y el mapa va más liviano (edificios 3D opcionales en Capas)."
+  "versionCode": 91,
+  "versionName": "0.47.1",
+  "apkUrl": "wrxdash-0.47.1.apk",
+  "sha256": "43331b960210533364d0636d462011b217b130f5299487eeb7d1381e66b569fd",
+  "notes": "Mapa más liviano (sin edificios 3D), estanque corregido según el tablero, DAM sin alarmas y un medidor de fluidez del mapa en el registro."
 }
