@@ -1,7 +1,7 @@
 {
-  "versionCode": 93,
-  "versionName": "0.48.0",
-  "apkUrl": "wrxdash-0.48.0.apk",
-  "sha256": "c8425a1527b4656c1904cd8dd0bea1fd6148c57aeda9c22335c713fd43b82b2a",
-  "notes": "Modo noche del mapa: se oscurece solo al ponerse el sol, en el mapa y en la guía. En Capas se puede dejar fijo de día o de noche."
+  "versionCode": 94,
+  "versionName": "0.49.0",
+  "apkUrl": "wrxdash-0.49.0.apk",
+  "sha256": "3c5894d912aede34f89a575dc0f5a606edd1091180b0c32900d2aaa08f1e6275",
+  "notes": "Doble pantalla: mapa a la izquierda y música, motor, Claudio o destinos a la derecha. Se abre con el botón de la esquina de abajo; dos toques llevan al inicio."
 }
