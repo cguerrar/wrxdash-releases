@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "0.46.0",
-  "apkUrl": "wrxdash-0.46.0.apk",
-  "sha256": "1b56a8281ecd536301a29dbff0850adebec346125d12f95774e0f1b7d1a2603e",
-  "notes": "Mapa al estilo de CarPlay: botones redondos a la derecha, flecha azul, mapa más limpio, cámara más inclinada y cercana, con edificios."
+  "versionCode": 88,
+  "versionName": "0.46.1",
+  "apkUrl": "wrxdash-0.46.1.apk",
+  "sha256": "49b5fa281b2fc8923a0ef0cbd78b217e2d5bc4d32e57ee70b26688e376cef93f",
+  "notes": "Guía: los carteles de Google ya no tapan medio mapa, la cámara se mantiene cerca también en carretera y los ojos de Claudio ya no tapan el límite de velocidad."
 }
