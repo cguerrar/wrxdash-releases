@@ -1,7 +1,7 @@
 {
-  "versionCode": 73,
-  "versionName": "0.36.4",
-  "apkUrl": "wrxdash-0.36.4.apk",
-  "sha256": "3d0ed777a0120747287936e891d05b2cb6f20879164e2a5dc0452b221bc69ca9",
-  "notes": "Segundo intento de la prueba de knock: corrige el tiempo entre los dos cuadros de la orden. Incluye la conversación de ida y vuelta."
+  "versionCode": 74,
+  "versionName": "0.40.0",
+  "apkUrl": "wrxdash-0.40.0.apk",
+  "sha256": "c5022484391ce3d604f03cb7234068ef66b69615ae7d5bb9b2c3c0339d3bc88a",
+  "notes": "Navegación con el motor de Google Maps (el mismo de CarPlay). La primera vez pide aceptar los términos de Google. La descarga es más grande (90 MB)."
 }
