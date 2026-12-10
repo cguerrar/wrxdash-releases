@@ -1,7 +1,7 @@
 {
-  "versionCode": 101,
-  "versionName": "0.52.0",
-  "apkUrl": "wrxdash-0.52.0.apk",
-  "sha256": "e8624adb75aaa3112138e026c8a51bfe3f2d5384e74020218ccfff5634665c8a",
-  "notes": "Seguridad: Claudio pide una clave en algunos encendidos y, si no la dicen, avisa por WhatsApp con la ubicación. Se configura en Configuración, Seguridad."
+  "versionCode": 102,
+  "versionName": "0.53.0",
+  "apkUrl": "wrxdash-0.53.0.apk",
+  "sha256": "7a01e05bf5111287b1d44fcd346c1d5ee51764a0ceae106742d45e2eea661bf5",
+  "notes": "Claudio conversa mejor: responde más corto, sabe cómo va el viaje sin preguntar, no pierde el hilo y se le puede interrumpir diciendo oye Claudio. Incluye la clave de seguridad con avisos por WhatsApp."
 }
