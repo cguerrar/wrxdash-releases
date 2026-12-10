@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "0.50.0",
-  "apkUrl": "wrxdash-0.50.0.apk",
-  "sha256": "5a6955d9a8a8d022bb8c386cdab90e87a03d803ead3125cd475c371d6088b110",
-  "notes": "Claudio oye mejor: ya no pierde el comienzo de la orden, reacciona al llamado sin esperar silencio y un toque en los ojos lo llama. La guía en media pantalla deja más mapa a la vista."
+  "versionCode": 98,
+  "versionName": "0.50.1",
+  "apkUrl": "wrxdash-0.50.1.apk",
+  "sha256": "fe95c4d056ca588386fece4ea6db6126baf76214e05867b4c35487db7d8a1477",
+  "notes": "El mapa se desliza parejo bajo la flecha (antes la flecha saltaba y el mapa la alcanzaba). Incluye el oído nuevo de Claudio y la guía acomodada en media pantalla."
 }
