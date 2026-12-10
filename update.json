@@ -1,7 +1,7 @@
 {
-  "versionCode": 96,
-  "versionName": "0.49.2",
-  "apkUrl": "wrxdash-0.49.2.apk",
-  "sha256": "9564be9ea7a62715ff797b6581d7a424a62546d66c1f778bdb13632f685c32b3",
-  "notes": "Modo noche arreglado: con el mapa en Relieve no se oscurecía; ahora de noche se muestra el mapa normal oscuro de Google."
+  "versionCode": 97,
+  "versionName": "0.50.0",
+  "apkUrl": "wrxdash-0.50.0.apk",
+  "sha256": "5a6955d9a8a8d022bb8c386cdab90e87a03d803ead3125cd475c371d6088b110",
+  "notes": "Claudio oye mejor: ya no pierde el comienzo de la orden, reacciona al llamado sin esperar silencio y un toque en los ojos lo llama. La guía en media pantalla deja más mapa a la vista."
 }
