@@ -1,7 +1,7 @@
 {
-  "versionCode": 99,
-  "versionName": "0.50.2",
-  "apkUrl": "wrxdash-0.50.2.apk",
-  "sha256": "5f7ffad432e3448b0d719c164abdc6ea3fb2a65d88d135e3817189b9a6a0b9dd",
-  "notes": "El ecualizador ahora tiene palancas normales, como una mesa de sonido."
+  "versionCode": 100,
+  "versionName": "0.51.0",
+  "apkUrl": "wrxdash-0.51.0.apk",
+  "sha256": "a48cdac33d0efd3091f75668e92c8fca2fea4f18a87ba19a69eb63c10a76b0fa",
+  "notes": "Avisa al llegar a la velocidad límite. Reloj del turbo con aguja, escala numerada y lectura más seguida. Claudio tiene más expresiones y ya no pone cara de enojado al hablar."
 }
