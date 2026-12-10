@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "0.49.1",
-  "apkUrl": "wrxdash-0.49.1.apk",
-  "sha256": "55835f6c457b6c6f6ff8a1da87b6d9b150fcf50a77f5121985f7078886d49a2c",
-  "notes": "Doble pantalla: mapa a la izquierda y música, motor, Claudio o destinos a la derecha. Se abre con el botón de la esquina de abajo; dos toques llevan al inicio."
+  "versionCode": 96,
+  "versionName": "0.49.2",
+  "apkUrl": "wrxdash-0.49.2.apk",
+  "sha256": "9564be9ea7a62715ff797b6581d7a424a62546d66c1f778bdb13632f685c32b3",
+  "notes": "Modo noche arreglado: con el mapa en Relieve no se oscurecía; ahora de noche se muestra el mapa normal oscuro de Google."
 }
