@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "0.51.0",
-  "apkUrl": "wrxdash-0.51.0.apk",
-  "sha256": "a48cdac33d0efd3091f75668e92c8fca2fea4f18a87ba19a69eb63c10a76b0fa",
-  "notes": "Avisa al llegar a la velocidad límite. Reloj del turbo con aguja, escala numerada y lectura más seguida. Claudio tiene más expresiones y ya no pone cara de enojado al hablar."
+  "versionCode": 101,
+  "versionName": "0.52.0",
+  "apkUrl": "wrxdash-0.52.0.apk",
+  "sha256": "e8624adb75aaa3112138e026c8a51bfe3f2d5384e74020218ccfff5634665c8a",
+  "notes": "Seguridad: Claudio pide una clave en algunos encendidos y, si no la dicen, avisa por WhatsApp con la ubicación. Se configura en Configuración, Seguridad."
 }
