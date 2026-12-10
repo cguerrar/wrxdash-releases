@@ -1,7 +1,7 @@
 {
-  "versionCode": 102,
-  "versionName": "0.53.0",
-  "apkUrl": "wrxdash-0.53.0.apk",
-  "sha256": "7a01e05bf5111287b1d44fcd346c1d5ee51764a0ceae106742d45e2eea661bf5",
-  "notes": "Claudio conversa mejor: responde más corto, sabe cómo va el viaje sin preguntar, no pierde el hilo y se le puede interrumpir diciendo oye Claudio. Incluye la clave de seguridad con avisos por WhatsApp."
+  "versionCode": 103,
+  "versionName": "0.54.0",
+  "apkUrl": "wrxdash-0.54.0.apk",
+  "sha256": "0a6eb8ee75713b12e8bc77009749ba78951cd0968d968ed1388649a2bf12cd6a",
+  "notes": "Claudio saluda al partir con lo que importa del día y redacta él mismo los avisos sin apuro (bencina, descanso). Incluye respuestas más cortas, interrupción por voz y la clave de seguridad."
 }
