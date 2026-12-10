@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "0.50.1",
-  "apkUrl": "wrxdash-0.50.1.apk",
-  "sha256": "fe95c4d056ca588386fece4ea6db6126baf76214e05867b4c35487db7d8a1477",
-  "notes": "El mapa se desliza parejo bajo la flecha (antes la flecha saltaba y el mapa la alcanzaba). Incluye el oído nuevo de Claudio y la guía acomodada en media pantalla."
+  "versionCode": 99,
+  "versionName": "0.50.2",
+  "apkUrl": "wrxdash-0.50.2.apk",
+  "sha256": "5f7ffad432e3448b0d719c164abdc6ea3fb2a65d88d135e3817189b9a6a0b9dd",
+  "notes": "El ecualizador ahora tiene palancas normales, como una mesa de sonido."
 }
