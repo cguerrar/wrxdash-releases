@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "0.55.0",
-  "apkUrl": "wrxdash-0.55.0.apk",
-  "sha256": "8b30c0a580148cfe9318f97ba40fdd8f6ebeeba4ddcc9c7d63e4b69152867b1c",
-  "notes": "Los avisos de seguridad ahora pueden llegar por Telegram. Se configura en Configuración, Seguridad, con el token de tu bot."
+  "versionCode": 105,
+  "versionName": "0.55.1",
+  "apkUrl": "wrxdash-0.55.1.apk",
+  "sha256": "067d9fe9d3dab197750c3d1834876c46e52a11a4041dd29fb5dea2c941215ee6",
+  "notes": "Avisos de seguridad por Telegram. El token del bot se puede pegar desde el teléfono, sin tipearlo en la radio (Configuración, Seguridad)."
 }
