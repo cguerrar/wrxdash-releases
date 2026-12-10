@@ -1,7 +1,7 @@
 {
-  "versionCode": 103,
-  "versionName": "0.54.0",
-  "apkUrl": "wrxdash-0.54.0.apk",
-  "sha256": "0a6eb8ee75713b12e8bc77009749ba78951cd0968d968ed1388649a2bf12cd6a",
-  "notes": "Claudio saluda al partir con lo que importa del día y redacta él mismo los avisos sin apuro (bencina, descanso). Incluye respuestas más cortas, interrupción por voz y la clave de seguridad."
+  "versionCode": 104,
+  "versionName": "0.55.0",
+  "apkUrl": "wrxdash-0.55.0.apk",
+  "sha256": "8b30c0a580148cfe9318f97ba40fdd8f6ebeeba4ddcc9c7d63e4b69152867b1c",
+  "notes": "Los avisos de seguridad ahora pueden llegar por Telegram. Se configura en Configuración, Seguridad, con el token de tu bot."
 }
