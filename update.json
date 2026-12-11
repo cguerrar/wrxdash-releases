@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "0.56.0",
-  "apkUrl": "wrxdash-0.56.0.apk",
-  "sha256": "1e4b63da4d809a408acf83e4471f95f3b9308ade2c2823dd209ff87c81616f9f",
-  "notes": "Pantalla de consumo: km por litro, gasto en pesos del viaje, de hoy, la semana y el mes. Los viajes se arman solos. Claudio ya no recita datos del auto sin que se los pidan."
+  "versionCode": 109,
+  "versionName": "0.57.0",
+  "apkUrl": "wrxdash-0.57.0.apk",
+  "sha256": "df4d69330615a6ab8f8cec69883c1636f067a81d2f1fee9c3b1a565bf0c1de91",
+  "notes": "Prueba de micrófono en Configuración: mide ruido, voz y eco con cada modo de micrófono de la radio. Incluye la pantalla de consumo y gasto de bencina."
 }
