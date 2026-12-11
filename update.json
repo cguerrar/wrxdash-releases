@@ -1,7 +1,7 @@
 {
-  "versionCode": 109,
-  "versionName": "0.57.0",
-  "apkUrl": "wrxdash-0.57.0.apk",
-  "sha256": "df4d69330615a6ab8f8cec69883c1636f067a81d2f1fee9c3b1a565bf0c1de91",
-  "notes": "Prueba de micrófono en Configuración: mide ruido, voz y eco con cada modo de micrófono de la radio. Incluye la pantalla de consumo y gasto de bencina."
+  "versionCode": 110,
+  "versionName": "0.57.1",
+  "apkUrl": "wrxdash-0.57.1.apk",
+  "sha256": "b909e0219c44288eeaa5a814ef03a44aeeec5c90cb4f9573aad0a9db18355d15",
+  "notes": "Claudio ya no corta una dirección a medio dictar. En Prueba de micrófono: botón para que escuche en modo llamada y prueba de hablar encima del sonido."
 }
