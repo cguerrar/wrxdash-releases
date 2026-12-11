@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "0.57.1",
-  "apkUrl": "wrxdash-0.57.1.apk",
-  "sha256": "b909e0219c44288eeaa5a814ef03a44aeeec5c90cb4f9573aad0a9db18355d15",
-  "notes": "Claudio ya no corta una dirección a medio dictar. En Prueba de micrófono: botón para que escuche en modo llamada y prueba de hablar encima del sonido."
+  "versionCode": 111,
+  "versionName": "0.58.0",
+  "apkUrl": "wrxdash-0.58.0.apk",
+  "sha256": "bbbe0cea917671bb3fec6dd49e739ad2867e613fd74d3c532aaf9a362bd1138a",
+  "notes": "Si una dirección calza con varios lugares, Claudio muestra una lista para elegir tocando o diciendo cuál. Se quitó la tarjeta grande de Google que preguntaba si el aviso sigue ahí. Incluye lo de la 0.57.1."
 }
