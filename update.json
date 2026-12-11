@@ -1,7 +1,7 @@
 {
-  "versionCode": 115,
-  "versionName": "0.59.0",
-  "apkUrl": "wrxdash-0.59.0.apk",
-  "sha256": "c3ec5773aa73b440fc811ce22497a87503054dc58957dbd935eb97f764a7a9d5",
-  "notes": "Claudio ahora escucha con el micrófono en modo llamada (voz mucho más fuerte y sin eco de los parlantes). Si la música se comporta raro, se vuelve al modo antiguo en Configuración > Prueba de micrófono. Sin controles de música repetidos en la doble pantalla."
+  "versionCode": 116,
+  "versionName": "0.59.1",
+  "apkUrl": "wrxdash-0.59.1.apk",
+  "sha256": "0175743d12e8cd5e9ff4b387d9dd247f8b14dd8d8efa6832195f114885d4856a",
+  "notes": "Vuelve el ecualizador: el micrófono regresa al modo antiguo (el modo llamada lo dejaba sin efecto). El dongle reintenta con el protocolo fijo si el auto no contesta."
 }
