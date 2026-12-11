@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "0.58.1",
-  "apkUrl": "wrxdash-0.58.1.apk",
-  "sha256": "8568267921acdfee9054b40e7eef044f2b402b4f5620e3d604235af86954c89b",
-  "notes": "Al buscar lugares (\"busca talleres de frenos\") o una dirección sin comuna, Claudio muestra la lista en su pantalla para elegir tocando, en vez de irse al mapa."
+  "versionCode": 113,
+  "versionName": "0.58.2",
+  "apkUrl": "wrxdash-0.58.2.apk",
+  "sha256": "44f35a93f1e2bcecd665cf129df2f58c9e1e06286c6c1121b5bb9cc96356f956",
+  "notes": "Claudio ya no corta una orden a la mitad (\"la configuración… de la radio\"). Listas para elegir tocando en búsquedas y direcciones."
 }
