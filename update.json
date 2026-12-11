@@ -1,7 +1,7 @@
 {
-  "versionCode": 107,
-  "versionName": "0.55.3",
-  "apkUrl": "wrxdash-0.55.3.apk",
-  "sha256": "00d6845f5bb3e39ec3f56bb2198a71805d09d5bae66c5a3dee93ef7899b7577c",
-  "notes": "Claudio ya no recita velocidad, música ni bencina cuando no se le pregunta. Incluye el arreglo del oído."
+  "versionCode": 108,
+  "versionName": "0.56.0",
+  "apkUrl": "wrxdash-0.56.0.apk",
+  "sha256": "1e4b63da4d809a408acf83e4471f95f3b9308ade2c2823dd209ff87c81616f9f",
+  "notes": "Pantalla de consumo: km por litro, gasto en pesos del viaje, de hoy, la semana y el mes. Los viajes se arman solos. Claudio ya no recita datos del auto sin que se los pidan."
 }
