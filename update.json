@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "0.58.2",
-  "apkUrl": "wrxdash-0.58.2.apk",
-  "sha256": "44f35a93f1e2bcecd665cf129df2f58c9e1e06286c6c1121b5bb9cc96356f956",
-  "notes": "Claudio ya no corta una orden a la mitad (\"la configuración… de la radio\"). Listas para elegir tocando en búsquedas y direcciones."
+  "versionCode": 114,
+  "versionName": "0.58.3",
+  "apkUrl": "wrxdash-0.58.3.apk",
+  "sha256": "b0990c13a62ad0a6212d0559d194d98e5ffbd19de3b4916727af51ab6cecf2eb",
+  "notes": "En la doble pantalla con el panel de música, la barra de abajo ya no repite los controles. Incluye las listas para elegir y el arreglo de órdenes cortadas."
 }
