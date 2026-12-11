@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "0.55.2",
-  "apkUrl": "wrxdash-0.55.2.apk",
-  "sha256": "6a77f9dc47015c63b3ba0e925c2c9c9345edaeb65172733a0d72327d49ab2357",
-  "notes": "Arreglo del oído de Claudio: ya no corta la escucha a los dos segundos ni se confunde con el golpe del micrófono al abrirse."
+  "versionCode": 107,
+  "versionName": "0.55.3",
+  "apkUrl": "wrxdash-0.55.3.apk",
+  "sha256": "00d6845f5bb3e39ec3f56bb2198a71805d09d5bae66c5a3dee93ef7899b7577c",
+  "notes": "Claudio ya no recita velocidad, música ni bencina cuando no se le pregunta. Incluye el arreglo del oído."
 }
