@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "0.58.0",
-  "apkUrl": "wrxdash-0.58.0.apk",
-  "sha256": "bbbe0cea917671bb3fec6dd49e739ad2867e613fd74d3c532aaf9a362bd1138a",
-  "notes": "Si una dirección calza con varios lugares, Claudio muestra una lista para elegir tocando o diciendo cuál. Se quitó la tarjeta grande de Google que preguntaba si el aviso sigue ahí. Incluye lo de la 0.57.1."
+  "versionCode": 112,
+  "versionName": "0.58.1",
+  "apkUrl": "wrxdash-0.58.1.apk",
+  "sha256": "8568267921acdfee9054b40e7eef044f2b402b4f5620e3d604235af86954c89b",
+  "notes": "Al buscar lugares (\"busca talleres de frenos\") o una dirección sin comuna, Claudio muestra la lista en su pantalla para elegir tocando, en vez de irse al mapa."
 }
