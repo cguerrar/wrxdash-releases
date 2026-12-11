@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "0.59.1",
-  "apkUrl": "wrxdash-0.59.1.apk",
-  "sha256": "0175743d12e8cd5e9ff4b387d9dd247f8b14dd8d8efa6832195f114885d4856a",
-  "notes": "Vuelve el ecualizador: el micrófono regresa al modo antiguo (el modo llamada lo dejaba sin efecto). El dongle reintenta con el protocolo fijo si el auto no contesta."
+  "versionCode": 117,
+  "versionName": "0.59.2",
+  "apkUrl": "wrxdash-0.59.2.apk",
+  "sha256": "f97f683079c0fce311ba870db4bd66f2ab1241b2ef5cab5c52b7b680c3cfa2e5",
+  "notes": "Revisión general: vuelve el ecualizador (micrófono en modo antiguo), listas para elegir tocando, órdenes que no se cortan, dongle con reintento, sin controles repetidos."
 }
