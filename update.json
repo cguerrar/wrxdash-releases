@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "0.58.3",
-  "apkUrl": "wrxdash-0.58.3.apk",
-  "sha256": "b0990c13a62ad0a6212d0559d194d98e5ffbd19de3b4916727af51ab6cecf2eb",
-  "notes": "En la doble pantalla con el panel de música, la barra de abajo ya no repite los controles. Incluye las listas para elegir y el arreglo de órdenes cortadas."
+  "versionCode": 115,
+  "versionName": "0.59.0",
+  "apkUrl": "wrxdash-0.59.0.apk",
+  "sha256": "c3ec5773aa73b440fc811ce22497a87503054dc58957dbd935eb97f764a7a9d5",
+  "notes": "Claudio ahora escucha con el micrófono en modo llamada (voz mucho más fuerte y sin eco de los parlantes). Si la música se comporta raro, se vuelve al modo antiguo en Configuración > Prueba de micrófono. Sin controles de música repetidos en la doble pantalla."
 }
