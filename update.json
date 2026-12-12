@@ -1,7 +1,7 @@
 {
-  "versionCode": 119,
-  "versionName": "0.60.0",
-  "apkUrl": "wrxdash-0.60.0.apk",
-  "sha256": "57e3abc257b7549ed87f362406196b258c3de4a26192a1f42c37bc483bf8a7e1",
-  "notes": "Pantalla de consumo nueva, en gráficos: reloj de rendimiento, estanque, gasto por día y rendimiento de los últimos viajes."
+  "versionCode": 120,
+  "versionName": "0.60.1",
+  "apkUrl": "wrxdash-0.60.1.apk",
+  "sha256": "3b4ffcd4f1acd27b79828e66a4c66eb626a8eaa8fdf5fb5b3ee7b2fc28323045",
+  "notes": "Claudio responde también a \"Claudio\" a secas. Un segundo toque en los ojos ya no corta lo que estás diciendo. La ruta pedida desde la doble pantalla ya no se cancela."
 }
