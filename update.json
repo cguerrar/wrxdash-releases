@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "0.60.1",
-  "apkUrl": "wrxdash-0.60.1.apk",
-  "sha256": "3b4ffcd4f1acd27b79828e66a4c66eb626a8eaa8fdf5fb5b3ee7b2fc28323045",
-  "notes": "Claudio responde también a \"Claudio\" a secas. Un segundo toque en los ojos ya no corta lo que estás diciendo. La ruta pedida desde la doble pantalla ya no se cancela."
+  "versionCode": 121,
+  "versionName": "0.60.2",
+  "apkUrl": "wrxdash-0.60.2.apk",
+  "sha256": "b1899201b6e1ccf6fc213bb56144797abf865b9f33b2999d76e5a2fcf2705d7f",
+  "notes": "Al llamarlo con \"Claudio\" ya no entiende \"audio\" como orden, responde más seguido (también con música) y no contesta a frases que nadie dijo."
 }
