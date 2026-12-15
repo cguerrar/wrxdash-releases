@@ -1,7 +1,7 @@
 {
-  "versionCode": 123,
-  "versionName": "0.62.0",
-  "apkUrl": "wrxdash-0.62.0.apk",
-  "sha256": "e28dc0f894f501d77f84b24929ceb747329ae8e1d8311940eaf2dad20a418fa5",
-  "notes": "Claudio entiende mejor: usa el reconocimiento de voz nuevo de Google y conoce los nombres de tu libreta. Si la app se reinicia, sigue la conversación donde quedó."
+  "versionCode": 124,
+  "versionName": "0.63.0",
+  "apkUrl": "wrxdash-0.63.0.apk",
+  "sha256": "ab63949a1caf3e4ec96ad38a752c9260ab1e09bd9fbdd01093d5ef62fe7695f6",
+  "notes": "Nuevo en Configuración: 'Enseñarle a Claudio tu llamado'. Graba tu voz diciendo Claudio y te envía las muestras por Telegram. Claudio ahora habla en español neutro."
 }
