@@ -1,7 +1,7 @@
 {
-  "versionCode": 127,
-  "versionName": "0.64.2",
-  "apkUrl": "wrxdash-0.64.2.apk",
-  "sha256": "424d71e24606c02c6d1757ed6eb993ead3e8d5a94c0d14c76f3c26b69a3d83cb",
-  "notes": "Configuración: la columna de botones ahora se desliza, así se alcanzan todos (buzón, enviar registro)."
+  "versionCode": 128,
+  "versionName": "0.65.0",
+  "apkUrl": "wrxdash-0.65.0.apk",
+  "sha256": "aef32cf301de451d2a32524647d0ab7675e824d3b3ef44a35f854213e58c0481",
+  "notes": "Buzón de Claude: ahora se conecta con un código corto que apruebas desde el teléfono, sin copiar tokens."
 }
