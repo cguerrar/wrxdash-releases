@@ -1,7 +1,7 @@
 {
-  "versionCode": 124,
-  "versionName": "0.63.0",
-  "apkUrl": "wrxdash-0.63.0.apk",
-  "sha256": "ab63949a1caf3e4ec96ad38a752c9260ab1e09bd9fbdd01093d5ef62fe7695f6",
-  "notes": "Nuevo en Configuración: 'Enseñarle a Claudio tu llamado'. Graba tu voz diciendo Claudio y te envía las muestras por Telegram. Claudio ahora habla en español neutro."
+  "versionCode": 125,
+  "versionName": "0.64.0",
+  "apkUrl": "wrxdash-0.64.0.apk",
+  "sha256": "62d74cf1185924d5198d2b5ef29476bef92b74780e8473d4e4cdd2010aaec51f",
+  "notes": "Buzón de Claude: conecta tu GitHub una vez en Configuración y las grabaciones y registros le llegan solos a Claude, sin códigos."
 }
