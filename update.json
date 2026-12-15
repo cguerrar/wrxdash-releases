@@ -1,7 +1,7 @@
 {
-  "versionCode": 122,
-  "versionName": "0.61.0",
-  "apkUrl": "wrxdash-0.61.0.apk",
-  "sha256": "5402b15dbf1cb45ce5957bfecb18cc9d37d41328bfe1fcc9f92d3013c9408398",
-  "notes": "Claudio sabe que te escucha por dictado y pregunta cuando no te entendió bien, recuerda más de la conversación y ya no la pierde con un corte de señal. Nuevo en Configuración: elegir el micrófono (interno o USB)."
+  "versionCode": 123,
+  "versionName": "0.62.0",
+  "apkUrl": "wrxdash-0.62.0.apk",
+  "sha256": "e28dc0f894f501d77f84b24929ceb747329ae8e1d8311940eaf2dad20a418fa5",
+  "notes": "Claudio entiende mejor: usa el reconocimiento de voz nuevo de Google y conoce los nombres de tu libreta. Si la app se reinicia, sigue la conversación donde quedó."
 }
