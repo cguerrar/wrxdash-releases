@@ -1,7 +1,7 @@
 {
-  "versionCode": 126,
-  "versionName": "0.64.1",
-  "apkUrl": "wrxdash-0.64.1.apk",
-  "sha256": "99bb25db7cca3c433c1f6a519a972e1d10078c8442be7f7969b0a777ac112309",
-  "notes": "Grabación del llamado: en la ronda con música, la app pone la música sola (y la pausa al terminar)."
+  "versionCode": 127,
+  "versionName": "0.64.2",
+  "apkUrl": "wrxdash-0.64.2.apk",
+  "sha256": "424d71e24606c02c6d1757ed6eb993ead3e8d5a94c0d14c76f3c26b69a3d83cb",
+  "notes": "Configuración: la columna de botones ahora se desliza, así se alcanzan todos (buzón, enviar registro)."
 }
