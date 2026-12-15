@@ -1,7 +1,7 @@
 {
-  "versionCode": 128,
-  "versionName": "0.65.0",
-  "apkUrl": "wrxdash-0.65.0.apk",
-  "sha256": "aef32cf301de451d2a32524647d0ab7675e824d3b3ef44a35f854213e58c0481",
-  "notes": "Buzón de Claude: ahora se conecta con un código corto que apruebas desde el teléfono, sin copiar tokens."
+  "versionCode": 129,
+  "versionName": "0.66.0",
+  "apkUrl": "wrxdash-0.66.0.apk",
+  "sha256": "feebc9ffd3224833adbec5fde5ba47f60591c9a05176b3afcc47c078e1697e01",
+  "notes": "Nuevo: detector propio de «Claudio», entrenado con tu voz. Actívalo en Configuración → Detector del llamado. Vosk sigue de respaldo."
 }
