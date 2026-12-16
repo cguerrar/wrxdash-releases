@@ -1,7 +1,7 @@
 {
-  "versionCode": 138,
-  "versionName": "0.73.1",
-  "apkUrl": "wrxdash-0.73.1.apk",
-  "sha256": "2cedb624267880f62ea84fe24882bc72b0f6f04e2389ae730b798db25cca27ae",
-  "notes": "Música: tocar una canción de En cola salta directo a ella, sin pasar por las anteriores."
+  "versionCode": 139,
+  "versionName": "0.73.2",
+  "apkUrl": "wrxdash-0.73.2.apk",
+  "sha256": "50e54bc8760b86b823e6749e93e1ac4f3988f522c60aee979b86394050768342",
+  "notes": "Claudio: se despierta menos sin razón. El detector propio ahora es más exigente (más con música) y Vosk tiene que confirmar que oyó «Claudio»."
 }
