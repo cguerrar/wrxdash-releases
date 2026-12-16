@@ -1,7 +1,7 @@
 {
-  "versionCode": 134,
-  "versionName": "0.71.0",
-  "apkUrl": "wrxdash-0.71.0.apk",
-  "sha256": "c7a897696f052727f29f396b503487e2dcc87b6de670847630093a84504ee0a1",
-  "notes": "Motor 3D: se ajusta a la pantalla de la radio y se abre solo cuando aparece cualquier código nuevo (se revisan cada 2 minutos), aunque no se encienda el check engine."
+  "versionCode": 135,
+  "versionName": "0.72.0",
+  "apkUrl": "wrxdash-0.72.0.apk",
+  "sha256": "6a63bd894ba973b4413651225ecb79e2368f7ff5da66af8047426be7c2cf57d9",
+  "notes": "Música: portadas en la biblioteca, aviso si Spotify suena en otro aparato y el ecualizador ya no toca la salida general. Registro con estado del audio."
 }
