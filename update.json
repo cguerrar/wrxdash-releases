@@ -1,7 +1,7 @@
 {
-  "versionCode": 135,
-  "versionName": "0.72.0",
-  "apkUrl": "wrxdash-0.72.0.apk",
-  "sha256": "6a63bd894ba973b4413651225ecb79e2368f7ff5da66af8047426be7c2cf57d9",
-  "notes": "Música: portadas en la biblioteca, aviso si Spotify suena en otro aparato y el ecualizador ya no toca la salida general. Registro con estado del audio."
+  "versionCode": 136,
+  "versionName": "0.72.1",
+  "apkUrl": "wrxdash-0.72.1.apk",
+  "sha256": "604ae2c83be66416bdcaa6eeb3fb97ee1d302660696437e88757fd6363549379",
+  "notes": "Música: el aviso de 'suena en otro aparato' ya no sale cuando suena en la radio, y dice en qué aparato suena."
 }
