@@ -1,7 +1,7 @@
 {
-  "versionCode": 131,
-  "versionName": "0.68.0",
-  "apkUrl": "wrxdash-0.68.0.apk",
-  "sha256": "f96b8a39653df9f6009d508c890647f1d4140c949cc952b73f4bb2e64c0382ca",
-  "notes": "Música renovada en ámbar: En cola, biblioteca con portadas, ecualizador siempre a mano y botón para pedirle música a Claudio."
+  "versionCode": 132,
+  "versionName": "0.69.0",
+  "apkUrl": "wrxdash-0.69.0.apk",
+  "sha256": "cc1c46dabd6ddcf259b345715a11213fc7dc62e78e6f58311fae90f556ee1aeb",
+  "notes": "Claudio: cuando busca información en internet, la muestra en texto ámbar a pantalla completa. Toca para volver."
 }
