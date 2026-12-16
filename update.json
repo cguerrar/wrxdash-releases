@@ -1,7 +1,7 @@
 {
-  "versionCode": 130,
-  "versionName": "0.67.0",
-  "apkUrl": "wrxdash-0.67.0.apk",
-  "sha256": "447c01d14a998d50010f3bbb07a5701d7da7b76fb283f29cc4d9c74b0bbf6312",
-  "notes": "Música: ahora puedes buscar en todo Spotify (canciones, artistas, álbumes y playlists). Filas con portada y botones más grandes."
+  "versionCode": 131,
+  "versionName": "0.68.0",
+  "apkUrl": "wrxdash-0.68.0.apk",
+  "sha256": "f96b8a39653df9f6009d508c890647f1d4140c949cc952b73f4bb2e64c0382ca",
+  "notes": "Música renovada en ámbar: En cola, biblioteca con portadas, ecualizador siempre a mano y botón para pedirle música a Claudio."
 }
