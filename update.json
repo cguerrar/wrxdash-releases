@@ -1,7 +1,7 @@
 {
-  "versionCode": 139,
-  "versionName": "0.73.2",
-  "apkUrl": "wrxdash-0.73.2.apk",
-  "sha256": "50e54bc8760b86b823e6749e93e1ac4f3988f522c60aee979b86394050768342",
-  "notes": "Claudio: se despierta menos sin razón. El detector propio ahora es más exigente (más con música) y Vosk tiene que confirmar que oyó «Claudio»."
+  "versionCode": 140,
+  "versionName": "0.74.0",
+  "apkUrl": "wrxdash-0.74.0.apk",
+  "sha256": "5d91ed23f3a09d3a4567af86205558024d45b4725dfa8e77afbea53f45fb035e",
+  "notes": "Modo karaoke: en Música, el botón Karaoke muestra la letra de lo que suena a pantalla completa, con la línea actual resaltada al ritmo de la canción. Si la letra va desfasada, se corre con «Letra antes» o «Letra después»."
 }
