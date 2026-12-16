@@ -1,7 +1,7 @@
 {
-  "versionCode": 132,
-  "versionName": "0.69.0",
-  "apkUrl": "wrxdash-0.69.0.apk",
-  "sha256": "cc1c46dabd6ddcf259b345715a11213fc7dc62e78e6f58311fae90f556ee1aeb",
-  "notes": "Claudio: cuando busca información en internet, la muestra en texto ámbar a pantalla completa. Toca para volver."
+  "versionCode": 133,
+  "versionName": "0.70.0",
+  "apkUrl": "wrxdash-0.70.0.apk",
+  "sha256": "177a954cf1035f12f0bcc1a1bf95adaf7e6c867da560b03a82c5a37ff6bba135",
+  "notes": "Motor 3D: cuando se enciende el check engine, la pantalla muestra la pieza de cada falla sobre el motor en ámbar, con qué revisar y datos en vivo. También desde Diagnóstico o pidiéndoselo a Claudio."
 }
