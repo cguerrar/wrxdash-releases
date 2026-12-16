@@ -1,7 +1,7 @@
 {
-  "versionCode": 136,
-  "versionName": "0.72.1",
-  "apkUrl": "wrxdash-0.72.1.apk",
-  "sha256": "604ae2c83be66416bdcaa6eeb3fb97ee1d302660696437e88757fd6363549379",
-  "notes": "Música: el aviso de 'suena en otro aparato' ya no sale cuando suena en la radio, y dice en qué aparato suena."
+  "versionCode": 137,
+  "versionName": "0.73.0",
+  "apkUrl": "wrxdash-0.73.0.apk",
+  "sha256": "15895091028320def041cb8724a523acead8199b1b1717deb4e44900fdbbfd7f",
+  "notes": "Ecualizador: cada perilla actúa en su frecuencia (los graves estaban corridos), vuelve a alcanzar a Spotify y trae 'Probar bandas' para medirlo en la radio."
 }
