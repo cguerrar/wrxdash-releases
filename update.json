@@ -1,7 +1,7 @@
 {
-  "versionCode": 129,
-  "versionName": "0.66.0",
-  "apkUrl": "wrxdash-0.66.0.apk",
-  "sha256": "feebc9ffd3224833adbec5fde5ba47f60591c9a05176b3afcc47c078e1697e01",
-  "notes": "Nuevo: detector propio de «Claudio», entrenado con tu voz. Actívalo en Configuración → Detector del llamado. Vosk sigue de respaldo."
+  "versionCode": 130,
+  "versionName": "0.67.0",
+  "apkUrl": "wrxdash-0.67.0.apk",
+  "sha256": "447c01d14a998d50010f3bbb07a5701d7da7b76fb283f29cc4d9c74b0bbf6312",
+  "notes": "Música: ahora puedes buscar en todo Spotify (canciones, artistas, álbumes y playlists). Filas con portada y botones más grandes."
 }
