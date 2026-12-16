@@ -1,7 +1,7 @@
 {
-  "versionCode": 137,
-  "versionName": "0.73.0",
-  "apkUrl": "wrxdash-0.73.0.apk",
-  "sha256": "15895091028320def041cb8724a523acead8199b1b1717deb4e44900fdbbfd7f",
-  "notes": "Ecualizador: cada perilla actúa en su frecuencia (los graves estaban corridos), vuelve a alcanzar a Spotify y trae 'Probar bandas' para medirlo en la radio."
+  "versionCode": 138,
+  "versionName": "0.73.1",
+  "apkUrl": "wrxdash-0.73.1.apk",
+  "sha256": "2cedb624267880f62ea84fe24882bc72b0f6f04e2389ae730b798db25cca27ae",
+  "notes": "Música: tocar una canción de En cola salta directo a ella, sin pasar por las anteriores."
 }
