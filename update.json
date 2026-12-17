@@ -1,7 +1,7 @@
 {
-  "versionCode": 141,
-  "versionName": "0.75.0",
-  "apkUrl": "wrxdash-0.75.0.apk",
-  "sha256": "fc7fb2893f1fb5a31a875e2cce79735480b0aa9171fca3c08ea9b770ed509256",
-  "notes": "Configuración y Diagnóstico nuevos. Configuración: el estado arriba, secciones a la izquierda y ajustes grandes a la derecha; lo técnico quedó en Taller. Diagnóstico: una tarjeta por código, lo más grave primero, con si puedes seguir manejando, qué revisar y un botón que abre el motor 3D directo en esa falla."
+  "versionCode": 142,
+  "versionName": "0.76.0",
+  "apkUrl": "wrxdash-0.76.0.apk",
+  "sha256": "173a379e0716fe8cc9a5afaa6e267d2c2d7c5472385f8aab8bfc6d4cd91b7ddf",
+  "notes": "Cada vez que envías el registro al buzón, también viajan las capturas de todas las pantallas que abriste (la última imagen de cada una), para revisar el diseño con calma."
 }
