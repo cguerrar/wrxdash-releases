@@ -1,7 +1,7 @@
 {
-  "versionCode": 140,
-  "versionName": "0.74.0",
-  "apkUrl": "wrxdash-0.74.0.apk",
-  "sha256": "5d91ed23f3a09d3a4567af86205558024d45b4725dfa8e77afbea53f45fb035e",
-  "notes": "Modo karaoke: en Música, el botón Karaoke muestra la letra de lo que suena a pantalla completa, con la línea actual resaltada al ritmo de la canción. Si la letra va desfasada, se corre con «Letra antes» o «Letra después»."
+  "versionCode": 141,
+  "versionName": "0.75.0",
+  "apkUrl": "wrxdash-0.75.0.apk",
+  "sha256": "fc7fb2893f1fb5a31a875e2cce79735480b0aa9171fca3c08ea9b770ed509256",
+  "notes": "Configuración y Diagnóstico nuevos. Configuración: el estado arriba, secciones a la izquierda y ajustes grandes a la derecha; lo técnico quedó en Taller. Diagnóstico: una tarjeta por código, lo más grave primero, con si puedes seguir manejando, qué revisar y un botón que abre el motor 3D directo en esa falla."
 }
