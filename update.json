@@ -1,7 +1,7 @@
 {
-  "versionCode": 142,
-  "versionName": "0.76.0",
-  "apkUrl": "wrxdash-0.76.0.apk",
-  "sha256": "173a379e0716fe8cc9a5afaa6e267d2c2d7c5472385f8aab8bfc6d4cd91b7ddf",
-  "notes": "Cada vez que envías el registro al buzón, también viajan las capturas de todas las pantallas que abriste (la última imagen de cada una), para revisar el diseño con calma."
+  "versionCode": 143,
+  "versionName": "0.76.1",
+  "apkUrl": "wrxdash-0.76.1.apk",
+  "sha256": "9bfce7b0764eb7ad7a0a96c907232253056321c975569c822ee16dd71da6c95f",
+  "notes": "Claudio pone la canción que pides y no el artista entero. Si no entiende bien el título, no pone cualquier cosa: busca entre las canciones del artista o te pregunta, y siempre sabe qué quedó sonando. El dictado aprende los nombres de tus canciones de Spotify. Incluye las capturas de pantalla de la 0.76.0."
 }
