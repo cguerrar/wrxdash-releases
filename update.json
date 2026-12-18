@@ -1,7 +1,7 @@
 {
-  "versionCode": 144,
-  "versionName": "0.76.2",
-  "apkUrl": "wrxdash-0.76.2.apk",
-  "sha256": "caae2b90b05edd4046d4191526adffdf4a50aadf8edf977d4736fa8963050ab7",
-  "notes": "Claudio usa el micrófono USB cuando está enchufado (antes la radio seguía con el interno). En Configuración > Micrófono puedes forzar el de la radio. Si enchufas o sacas el USB, Claudio cambia solo."
+  "versionCode": 145,
+  "versionName": "0.76.3",
+  "apkUrl": "wrxdash-0.76.3.apk",
+  "sha256": "08ade529908b53647bc77d4b627ede16c585ec0d17f7ef27895e2cad1cf57a21",
+  "notes": "El registro ahora muestra los aparatos USB que detecta la radio, para saber por qué no se usa el micrófono USB. Incluye lo de la 0.76.2: Claudio usa el mic USB si Android lo ofrece."
 }
