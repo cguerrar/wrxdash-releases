@@ -1,7 +1,7 @@
 {
-  "versionCode": 145,
-  "versionName": "0.76.3",
-  "apkUrl": "wrxdash-0.76.3.apk",
-  "sha256": "08ade529908b53647bc77d4b627ede16c585ec0d17f7ef27895e2cad1cf57a21",
-  "notes": "El registro ahora muestra los aparatos USB que detecta la radio, para saber por qué no se usa el micrófono USB. Incluye lo de la 0.76.2: Claudio usa el mic USB si Android lo ofrece."
+  "versionCode": 146,
+  "versionName": "0.77.0",
+  "apkUrl": "wrxdash-0.77.0.apk",
+  "sha256": "9ddcb914a8994698cd728a5680e34d7b84685160cd69a4cf7c49585dc4f1ce81",
+  "notes": "Claudio escucha por el micrófono USB: como el Android de la radio no lo ofrece, la app lo lee directo. La primera vez pide permiso USB: marca usar por defecto y acepta. Si el USB falla, vuelve solo al micrófono de la radio."
 }
