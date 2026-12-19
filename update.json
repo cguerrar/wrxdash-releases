@@ -1,7 +1,7 @@
 {
-  "versionCode": 155,
-  "versionName": "0.83.0",
-  "apkUrl": "wrxdash-0.83.0.apk",
-  "sha256": "2f3b858339268d2b34dfa7ad0e6867b6dc6f45f8d50b1f8092b840749367d164",
-  "notes": "Claudio y Diagnóstico conocen las fallas típicas del FA20DIT (carbón, mezcla rica o pobre, picado, temperatura, aceite, AVCS) y las cruzan con tus datos en vivo: sin códigos igual te avisan si algo se sale de lo normal y te dicen qué revisar primero. En cada código aparecen las fallas típicas junto a los boletines Subaru."
+  "versionCode": 156,
+  "versionName": "0.84.0",
+  "apkUrl": "wrxdash-0.84.0.apk",
+  "sha256": "24e5a9a461e4ff86a412c4185c963a5838b316988125f23794d95600291b4623",
+  "notes": "Ahora puedes tener más de un vehículo: en Configuración › Vehículos agregas uno del catálogo, le pones nombre y estanque, y eliges cuál está en uso. Se suma la Ford F-150 2014 cabina simple (3.7 V6, 5.0 V8 y 3.5 EcoBoost) con su ficha, sus fallas conocidas y su motor en 3D. En los motores sin turbo el reloj muestra la carga del motor y Claudio no habla de turbo. El WRX sigue igual. En Configuración › Cuentas y claves puedes usar tus propias cuentas de Claude, Google, Spotify, Telegram y buzón, y probar cada una; si no pones nada, todo funciona como antes."
 }
