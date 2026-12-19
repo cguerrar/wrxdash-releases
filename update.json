@@ -1,7 +1,7 @@
 {
-  "versionCode": 153,
-  "versionName": "0.81.0",
-  "apkUrl": "wrxdash-0.81.0.apk",
-  "sha256": "f184847f1881494aa401aa47f9e66460d7ed3c4546696347bee0b1dc6db2cf18",
-  "notes": "Claudio conversa como Jarvis: más ingenio, se adelanta y no contesta al ruido ni a las canciones. Cierra la charla con «gracias» o «eso es todo», dice «déjame buscarlo» mientras trabaja y suena un tono cuando te escucha. Comenta el viaje al llegar, recuerda lo conversado otros días y puede usar una voz más natural. Ajustes nuevos en Configuración > Claudio."
+  "versionCode": 154,
+  "versionName": "0.82.0",
+  "apkUrl": "wrxdash-0.82.0.apk",
+  "sha256": "eeccd4d413e46fe8510c8e7e6c6b6bba41dcf746933e279c06ee1ed11adffd5d",
+  "notes": "Boletines Subaru conocidos en cada código de falla: se ven en Diagnóstico, en el motor 3D y Claudio los menciona (confírmalos por VIN con el concesionario). Al pie de Diagnóstico, los boletines generales del WRX 2016. P015A/B ahora apuntan al sensor A/F. Incluye todo lo de la 0.81 (Claudio conversador tipo Jarvis)."
 }
