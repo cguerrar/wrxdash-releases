@@ -1,7 +1,7 @@
 {
-  "versionCode": 159,
-  "versionName": "0.86.0",
-  "apkUrl": "wrxdash-0.86.0.apk",
-  "sha256": "6169eaae85b9de4a03facf0f3543548c8a152343ffd81f57824fe8d2d3058d4a",
-  "notes": "Claudio vuelve a oír cuando lo llamas: los dos detectores trabajan juntos y ya no se exige tanto con música o ruido de ruta (probado con tus grabaciones: de 9 a 40 llamados oídos de 50). Si dices «Claudio» mientras quedó atento, te escucha al tiro; si lo llamas mientras piensa o habla, deja eso y te escucha. Después de una pregunta sin respuesta vuelve de inmediato a esperar el llamado. Además: Inicio rediseñado con más datos, la Guía conserva los avisos y limpieza de código."
+  "versionCode": 160,
+  "versionName": "0.87.0",
+  "apkUrl": "wrxdash-0.87.0.apk",
+  "sha256": "3b204485172373cb408edb2c3ce36dd6c177870186d8184b424ff4a8a87e618d",
+  "notes": "Portada ordenada: vuelven las 6 calugas con fondo, y cada una muestra un dato (viaje en Mapa, canción en Música, estanque en Auto). Arriba, un solo panel con 4 datos grandes y 5 más chicos (admisión o carga, AFR, knock, DAM y acelerador), y la hora bajo el velocímetro. Incluye todo lo de la 0.86.0, también el arreglo del llamado a Claudio."
 }
