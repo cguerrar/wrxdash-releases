@@ -1,7 +1,7 @@
 {
-  "versionCode": 151,
-  "versionName": "0.79.1",
-  "apkUrl": "wrxdash-0.79.1.apk",
-  "sha256": "b46ea8d52584e5c41ae4522c36968ad8b20f1aa204557e450c5742d267bd148c",
-  "notes": "Configuración › Sistema: los servicios de Google ya no salen en naranjo cuando solo están desactualizados; el mapa, la guía y el GPS funcionan igual. El registro anota su estado exacto."
+  "versionCode": 152,
+  "versionName": "0.80.0",
+  "apkUrl": "wrxdash-0.80.0.apk",
+  "sha256": "8e96a03b9e513e7102d1d0793803a8d198c3e3b1074343d5a3c2f097fd998686",
+  "notes": "Diagnóstico del motor: el dibujo 3D ahora tiene la forma del FA20 (tapas de levas, bobinas de lado, distribución con correa y alternador, intercooler con aletas). Las fallas y textos no cambian."
 }
