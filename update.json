@@ -1,7 +1,7 @@
 {
-  "versionCode": 149,
-  "versionName": "0.78.0",
-  "apkUrl": "wrxdash-0.78.0.apk",
-  "sha256": "6f841c05436f9cc25d35e6eed542bc22b668834e06a2f965d931dc4717c5cc9c",
-  "notes": "Barra fija abajo en todas las pantallas: Inicio o Volver a la izquierda y Claudio a la derecha. Todo más grande, en ámbar y con coma decimal. Inicio con 4 datos y accesos grandes; Música con un solo acceso al ecualizador; Claudio muestra qué está haciendo y la respuesta completa; Auto con la autonomía en grande; Diagnóstico avisa si la mezcla corrige fuerte."
+  "versionCode": 150,
+  "versionName": "0.79.0",
+  "apkUrl": "wrxdash-0.79.0.apk",
+  "sha256": "ddc751c4055589b1cf5926b445036c167584b8bdfdfdd4ac80c4cae3b49f66b3",
+  "notes": "Configuración nueva, más grande y ordenada: siete secciones con ícono (Atajos, Auto y dongle, Claudio, Música, Seguridad, Sistema, Soporte), cuatro atajos grandes al abrir y arriba solo los avisos, que llevan a donde se arreglan. Las tarjetas de Diagnóstico también crecieron."
 }
