@@ -1,7 +1,7 @@
 {
-  "versionCode": 147,
-  "versionName": "0.77.1",
-  "apkUrl": "wrxdash-0.77.1.apk",
-  "sha256": "88e27f865383c8187f24a943e0b170ede69538784c8f22fbd792448846eec3a8",
-  "notes": "El micrófono USB suena más limpio: se filtra bien al pasarlo a 16 kHz y se le quita el corrimiento, para que Claudio te entienda mejor. Claudio ya sabe por cuál micrófono te escucha."
+  "versionCode": 148,
+  "versionName": "0.77.2",
+  "apkUrl": "wrxdash-0.77.2.apk",
+  "sha256": "01acca2f6f6a1d3d237e87e4e7df2eb1feb5a5d50c9c2e1424ce649f60ff489c",
+  "notes": "Tocar el reproductor de Inicio abre Música. El corazón de favoritos ahora muestra si la canción de verdad está en tus me gusta, y tocarlo de nuevo la quita."
 }
