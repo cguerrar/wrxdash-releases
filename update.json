@@ -1,7 +1,7 @@
 {
-  "versionCode": 150,
-  "versionName": "0.79.0",
-  "apkUrl": "wrxdash-0.79.0.apk",
-  "sha256": "ddc751c4055589b1cf5926b445036c167584b8bdfdfdd4ac80c4cae3b49f66b3",
-  "notes": "Configuración nueva, más grande y ordenada: siete secciones con ícono (Atajos, Auto y dongle, Claudio, Música, Seguridad, Sistema, Soporte), cuatro atajos grandes al abrir y arriba solo los avisos, que llevan a donde se arreglan. Las tarjetas de Diagnóstico también crecieron."
+  "versionCode": 151,
+  "versionName": "0.79.1",
+  "apkUrl": "wrxdash-0.79.1.apk",
+  "sha256": "b46ea8d52584e5c41ae4522c36968ad8b20f1aa204557e450c5742d267bd148c",
+  "notes": "Configuración › Sistema: los servicios de Google ya no salen en naranjo cuando solo están desactualizados; el mapa, la guía y el GPS funcionan igual. El registro anota su estado exacto."
 }
