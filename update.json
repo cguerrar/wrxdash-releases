@@ -1,7 +1,7 @@
 {
-  "versionCode": 154,
-  "versionName": "0.82.0",
-  "apkUrl": "wrxdash-0.82.0.apk",
-  "sha256": "eeccd4d413e46fe8510c8e7e6c6b6bba41dcf746933e279c06ee1ed11adffd5d",
-  "notes": "Boletines Subaru conocidos en cada código de falla: se ven en Diagnóstico, en el motor 3D y Claudio los menciona (confírmalos por VIN con el concesionario). Al pie de Diagnóstico, los boletines generales del WRX 2016. P015A/B ahora apuntan al sensor A/F. Incluye todo lo de la 0.81 (Claudio conversador tipo Jarvis)."
+  "versionCode": 155,
+  "versionName": "0.83.0",
+  "apkUrl": "wrxdash-0.83.0.apk",
+  "sha256": "2f3b858339268d2b34dfa7ad0e6867b6dc6f45f8d50b1f8092b840749367d164",
+  "notes": "Claudio y Diagnóstico conocen las fallas típicas del FA20DIT (carbón, mezcla rica o pobre, picado, temperatura, aceite, AVCS) y las cruzan con tus datos en vivo: sin códigos igual te avisan si algo se sale de lo normal y te dicen qué revisar primero. En cada código aparecen las fallas típicas junto a los boletines Subaru."
 }
