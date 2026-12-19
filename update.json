@@ -1,7 +1,7 @@
 {
-  "versionCode": 156,
-  "versionName": "0.84.0",
-  "apkUrl": "wrxdash-0.84.0.apk",
-  "sha256": "24e5a9a461e4ff86a412c4185c963a5838b316988125f23794d95600291b4623",
-  "notes": "Ahora puedes tener más de un vehículo: en Configuración › Vehículos agregas uno del catálogo, le pones nombre y estanque, y eliges cuál está en uso. Se suma la Ford F-150 2014 cabina simple (3.7 V6, 5.0 V8 y 3.5 EcoBoost) con su ficha, sus fallas conocidas y su motor en 3D. En los motores sin turbo el reloj muestra la carga del motor y Claudio no habla de turbo. El WRX sigue igual. En Configuración › Cuentas y claves puedes usar tus propias cuentas de Claude, Google, Spotify, Telegram y buzón, y probar cada una; si no pones nada, todo funciona como antes."
+  "versionCode": 157,
+  "versionName": "0.85.0",
+  "apkUrl": "wrxdash-0.85.0.apk",
+  "sha256": "3809c3bfc4e86186e4588793c1ad4c0d1bf8cd44bec2839444f13a19fa0e0b4c",
+  "notes": "Revisión de diseño de toda la app. Ninguna letra queda bajo 18 px y los botones del mapa, la guía, Música, Karaoke, Destinos y Bencina son más grandes para tocarlos manejando. Lo que falta configurar se marca en ámbar en vez de naranjo, y en Bencina el gasto alto va en gris en vez de rojo. Se arregla Cuentas y claves, donde dos filas salían en blanco. Vehículos tiene ícono de garaje. Incluye todo lo de la 0.84.0."
 }
