@@ -1,7 +1,7 @@
 {
-  "versionCode": 157,
-  "versionName": "0.85.0",
-  "apkUrl": "wrxdash-0.85.0.apk",
-  "sha256": "3809c3bfc4e86186e4588793c1ad4c0d1bf8cd44bec2839444f13a19fa0e0b4c",
-  "notes": "Revisión de diseño de toda la app. Ninguna letra queda bajo 18 px y los botones del mapa, la guía, Música, Karaoke, Destinos y Bencina son más grandes para tocarlos manejando. Lo que falta configurar se marca en ámbar en vez de naranjo, y en Bencina el gasto alto va en gris en vez de rojo. Se arregla Cuentas y claves, donde dos filas salían en blanco. Vehículos tiene ícono de garaje. Incluye todo lo de la 0.84.0."
+  "versionCode": 158,
+  "versionName": "0.85.1",
+  "apkUrl": "wrxdash-0.85.1.apk",
+  "sha256": "e90213c878411a2ca9beba40fe6ee2fb317aefed1d43195406a4c5bab4cc9137",
+  "notes": "Arreglos de lo que se vio mal en la 0.85.0. En Configuración, el panel izquierdo muestra solo el nombre de cada sección, sin la línea cortada, y un punto ámbar marca lo que falta. En Música, Karaoke vuelve a ser un botón con su nombre junto a los controles. En Diagnóstico, el código ya no corta la palabra «guardado»."
 }
