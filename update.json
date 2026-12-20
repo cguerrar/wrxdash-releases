@@ -1,7 +1,7 @@
 {
-  "versionCode": 161,
-  "versionName": "0.88.0",
-  "apkUrl": "wrxdash-0.88.0.apk",
-  "sha256": "89ffe8e8bc4004e72453fb8e652598fecb58e8f44e9498813290c4ca20c842b7",
-  "notes": "Claudio ya no dice «No te escuché» cuando se abre solo: si el llamado fue dudoso y nadie le dio una orden, vuelve callado a donde estabas, y no contesta conversaciones que no eran para él. El registro y las capturas suben juntos en un solo envío, y solo las pantallas que cambiaron (menos datos móviles)."
+  "versionCode": 162,
+  "versionName": "0.89.0",
+  "apkUrl": "wrxdash-0.89.0.apk",
+  "sha256": "977ed0e3ff3482408e5512b22d97746d2a716013b769a4db553a2f7cb1308b1c",
+  "notes": "La radio ya conversa con la app del iPhone: recibe destinos que mandas desde el teléfono (también compartidos desde WhatsApp) y abre la ruta, sube el estado del auto y una bitácora de fallas, y Claudio comparte memoria y conversación con el Claudio del iPhone."
 }
