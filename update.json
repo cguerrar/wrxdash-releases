@@ -1,7 +1,7 @@
 {
-  "versionCode": 160,
-  "versionName": "0.87.0",
-  "apkUrl": "wrxdash-0.87.0.apk",
-  "sha256": "3b204485172373cb408edb2c3ce36dd6c177870186d8184b424ff4a8a87e618d",
-  "notes": "Portada ordenada: vuelven las 6 calugas con fondo, y cada una muestra un dato (viaje en Mapa, canción en Música, estanque en Auto). Arriba, un solo panel con 4 datos grandes y 5 más chicos (admisión o carga, AFR, knock, DAM y acelerador), y la hora bajo el velocímetro. Incluye todo lo de la 0.86.0, también el arreglo del llamado a Claudio."
+  "versionCode": 161,
+  "versionName": "0.88.0",
+  "apkUrl": "wrxdash-0.88.0.apk",
+  "sha256": "89ffe8e8bc4004e72453fb8e652598fecb58e8f44e9498813290c4ca20c842b7",
+  "notes": "Claudio ya no dice «No te escuché» cuando se abre solo: si el llamado fue dudoso y nadie le dio una orden, vuelve callado a donde estabas, y no contesta conversaciones que no eran para él. El registro y las capturas suben juntos en un solo envío, y solo las pantallas que cambiaron (menos datos móviles)."
 }
