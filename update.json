@@ -1,7 +1,7 @@
 {
-  "versionCode": 162,
-  "versionName": "0.89.0",
-  "apkUrl": "wrxdash-0.89.0.apk",
-  "sha256": "977ed0e3ff3482408e5512b22d97746d2a716013b769a4db553a2f7cb1308b1c",
-  "notes": "La radio ya conversa con la app del iPhone: recibe destinos que mandas desde el teléfono (también compartidos desde WhatsApp) y abre la ruta, sube el estado del auto y una bitácora de fallas, y Claudio comparte memoria y conversación con el Claudio del iPhone."
+  "versionCode": 163,
+  "versionName": "0.90.0",
+  "apkUrl": "wrxdash-0.90.0.apk",
+  "sha256": "471d96436e53047131d52cbf9b5168b3bf0e9c01cfdbe1fb5be647ed138a6588",
+  "notes": "Amazon Music en la pantalla Música, junto a Spotify: toca el nombre del servicio para cambiar, o dile a Claudio «pon Queen en Amazon Music». Necesita la app Amazon Music instalada en la radio con tu sesión iniciada y, para los controles, WRX Dash activado en Acceso a notificaciones."
 }
