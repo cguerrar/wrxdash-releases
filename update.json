@@ -1,7 +1,7 @@
 {
-  "versionCode": 163,
-  "versionName": "0.90.0",
-  "apkUrl": "wrxdash-0.90.0.apk",
-  "sha256": "471d96436e53047131d52cbf9b5168b3bf0e9c01cfdbe1fb5be647ed138a6588",
-  "notes": "Amazon Music en la pantalla Música, junto a Spotify: toca el nombre del servicio para cambiar, o dile a Claudio «pon Queen en Amazon Music». Necesita la app Amazon Music instalada en la radio con tu sesión iniciada y, para los controles, WRX Dash activado en Acceso a notificaciones."
+  "versionCode": 164,
+  "versionName": "0.90.1",
+  "apkUrl": "wrxdash-0.90.1.apk",
+  "sha256": "c1480a7f655d1d34b2a74affea096260e4295014ea66a99992c89407d8ddabea",
+  "notes": "Biblioteca para Amazon Music hecha en WRX Dash: lo que has escuchado, tus artistas, tus álbumes y las listas que escribas. Amazon no deja ver la suya desde otras apps. Donde iba la cola ahora salen tus canciones recientes."
 }
