@@ -1,7 +1,7 @@
 {
-  "versionCode": 165,
-  "versionName": "0.91.0",
-  "apkUrl": "wrxdash-0.91.0.apk",
-  "sha256": "4c1785f31acb40da3cc90fe515498ac20709b728b97f889e1b8c0fab052c4beb",
-  "notes": "Preparada para mostrar tu biblioteca real de Amazon Music cuando Amazon abra el acceso (lo espera hacia marzo de 2027). Hasta entonces, la Biblioteca sigue igual que en 0.90.1."
+  "versionCode": 166,
+  "versionName": "0.92.0",
+  "apkUrl": "wrxdash-0.92.0.apk",
+  "sha256": "794dbf3b0d416a94e185b1a7a9dd437b1991174b0911401c55c5d2b9bb51ab38",
+  "notes": "Amazon Music: si quedó sonando, sigue sola al encender el auto. El botón de reproducir la despierta aunque esté cerrada. La Biblioteca abre al instante y lo último que escuchaste aparece al encender."
 }
