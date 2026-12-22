@@ -1,7 +1,7 @@
 {
-  "versionCode": 164,
-  "versionName": "0.90.1",
-  "apkUrl": "wrxdash-0.90.1.apk",
-  "sha256": "c1480a7f655d1d34b2a74affea096260e4295014ea66a99992c89407d8ddabea",
-  "notes": "Biblioteca para Amazon Music hecha en WRX Dash: lo que has escuchado, tus artistas, tus álbumes y las listas que escribas. Amazon no deja ver la suya desde otras apps. Donde iba la cola ahora salen tus canciones recientes."
+  "versionCode": 165,
+  "versionName": "0.91.0",
+  "apkUrl": "wrxdash-0.91.0.apk",
+  "sha256": "4c1785f31acb40da3cc90fe515498ac20709b728b97f889e1b8c0fab052c4beb",
+  "notes": "Preparada para mostrar tu biblioteca real de Amazon Music cuando Amazon abra el acceso (lo espera hacia marzo de 2027). Hasta entonces, la Biblioteca sigue igual que en 0.90.1."
 }
