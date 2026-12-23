@@ -1,7 +1,7 @@
 {
-  "versionCode": 167,
-  "versionName": "0.93.0",
-  "apkUrl": "wrxdash-0.93.0.apk",
-  "sha256": "c42fcf73834968615f76730d5b794ba72a2dee507151b97fa13cc907a8d7cf7e",
-  "notes": "Claudio escucha mejor: si duda de un llamado, lo confirma con Google antes de abrirse, y una búsqueda cortada ya no lo deja sin responder. Ojitos: un toque lo llama, dos toques lo dejan sordo o vuelve a escuchar. Se quitó Amazon Music. Spotify sigue solo al encender si quedó sonando, muestra lo último escuchado y abre la biblioteca al instante. Pídele una lista a Claudio: «ponme rock en español para dos horas»."
+  "versionCode": 168,
+  "versionName": "0.93.1",
+  "apkUrl": "wrxdash-0.93.1.apk",
+  "sha256": "820c32e9bf35eddca4adf2b8224591319154e21ae1a6fdf73418ce0f4bc48dc8",
+  "notes": "Si Spotify rechaza pedidos por internet alegando falta de Premium, la app usa lo que permita Spotify en la radio para mostrar la cola y tocar música, dice qué cuenta es la que Spotify no reconoce y guarda su respuesta exacta en el registro."
 }
