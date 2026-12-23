@@ -1,7 +1,7 @@
 {
-  "versionCode": 168,
-  "versionName": "0.93.1",
-  "apkUrl": "wrxdash-0.93.1.apk",
-  "sha256": "820c32e9bf35eddca4adf2b8224591319154e21ae1a6fdf73418ce0f4bc48dc8",
-  "notes": "Si Spotify rechaza pedidos por internet alegando falta de Premium, la app usa lo que permita Spotify en la radio para mostrar la cola y tocar música, dice qué cuenta es la que Spotify no reconoce y guarda su respuesta exacta en el registro."
+  "versionCode": 169,
+  "versionName": "0.93.2",
+  "apkUrl": "wrxdash-0.93.2.apk",
+  "sha256": "f9b3d8adbda962ffff7c3c77ae0214b067fb40be305b8804157a52ef5982829c",
+  "notes": "Configuración > Música muestra con qué cuenta de Spotify está conectada WRX Dash y permite cambiarla. Si Spotify rechaza pedidos por falta de Premium, la app dice qué cuenta no reconoce, guarda la respuesta exacta en el registro y usa lo que permita Spotify en la radio."
 }
