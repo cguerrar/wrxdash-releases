@@ -1,7 +1,7 @@
 {
-  "versionCode": 166,
-  "versionName": "0.92.0",
-  "apkUrl": "wrxdash-0.92.0.apk",
-  "sha256": "794dbf3b0d416a94e185b1a7a9dd437b1991174b0911401c55c5d2b9bb51ab38",
-  "notes": "Amazon Music: si quedó sonando, sigue sola al encender el auto. El botón de reproducir la despierta aunque esté cerrada. La Biblioteca abre al instante y lo último que escuchaste aparece al encender."
+  "versionCode": 167,
+  "versionName": "0.93.0",
+  "apkUrl": "wrxdash-0.93.0.apk",
+  "sha256": "c42fcf73834968615f76730d5b794ba72a2dee507151b97fa13cc907a8d7cf7e",
+  "notes": "Claudio escucha mejor: si duda de un llamado, lo confirma con Google antes de abrirse, y una búsqueda cortada ya no lo deja sin responder. Ojitos: un toque lo llama, dos toques lo dejan sordo o vuelve a escuchar. Se quitó Amazon Music. Spotify sigue solo al encender si quedó sonando, muestra lo último escuchado y abre la biblioteca al instante. Pídele una lista a Claudio: «ponme rock en español para dos horas»."
 }
