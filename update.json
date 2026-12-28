@@ -1,7 +1,7 @@
 {
-  "versionCode": 169,
-  "versionName": "0.93.2",
-  "apkUrl": "wrxdash-0.93.2.apk",
-  "sha256": "f9b3d8adbda962ffff7c3c77ae0214b067fb40be305b8804157a52ef5982829c",
-  "notes": "Configuración > Música muestra con qué cuenta de Spotify está conectada WRX Dash y permite cambiarla. Si Spotify rechaza pedidos por falta de Premium, la app dice qué cuenta no reconoce, guarda la respuesta exacta en el registro y usa lo que permita Spotify en la radio."
+  "versionCode": 170,
+  "versionName": "0.93.3",
+  "apkUrl": "wrxdash-0.93.3.apk",
+  "sha256": "6cbc0f7d455240fd6efd6d27679bd3b40542f39dd865d8a77803b6f87d70c6e7",
+  "notes": "Ya no hace falta abrir Spotify a mano: si la radio lo cerró, WRX Dash lo abre un momento y vuelve a tu pantalla. Funciona al encender, con el botón de reproducir, al elegir música y con Claudio."
 }
