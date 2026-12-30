@@ -1,7 +1,7 @@
 {
-  "versionCode": 172,
-  "versionName": "0.93.5",
-  "apkUrl": "wrxdash-0.93.5.apk",
-  "sha256": "83249cd2d8601f4426c028ede1ea7bceecb941d2abb4f82aeed19050ded2770a",
-  "notes": "Al tocar los ojos, Claudio escucha al instante: suena un tono y ya puedes hablar. Filtra el ruido del camino y, si no te oye, te lo dice en voz alta y escucha otra vez. Dos toques seguidos lo dejan sordo, igual que antes. Cuando quiere decirte algo, prepara primero el mensaje y la voz, y recién entonces aparece. El registro y las capturas vuelven a llegar al buzón en un solo envío."
+  "versionCode": 173,
+  "versionName": "0.93.6",
+  "apkUrl": "wrxdash-0.93.6.apk",
+  "sha256": "d7c9aae634d2d036c92c44e6e70f2a435de712402b4e6e18f7fad2179148959b",
+  "notes": "Claudio: botón Silenciar/Escuchar en su pantalla, abajo a la derecha, para dejarlo sordo o que vuelva a oírte (también de voz). Los avisos que no son urgentes esperan si le estás hablando, y si lo tocas mientras da uno se calla y te escucha. El clima, solo si lo preguntas."
 }
