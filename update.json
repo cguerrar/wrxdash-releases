@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "0.93.4",
-  "apkUrl": "wrxdash-0.93.4.apk",
-  "sha256": "6730adbd17b4c4252837ce425ac79dffd922ed67659bd14e1a8dec28ca4af065",
-  "notes": "El registro y las capturas vuelven a llegar al buzón en un solo envío aunque justo se esté mandando el estado del auto: si otro cambio llega antes, se reintenta encima en vez de subir archivo por archivo."
+  "versionCode": 172,
+  "versionName": "0.93.5",
+  "apkUrl": "wrxdash-0.93.5.apk",
+  "sha256": "83249cd2d8601f4426c028ede1ea7bceecb941d2abb4f82aeed19050ded2770a",
+  "notes": "Al tocar los ojos, Claudio escucha al instante: suena un tono y ya puedes hablar. Filtra el ruido del camino y, si no te oye, te lo dice en voz alta y escucha otra vez. Dos toques seguidos lo dejan sordo, igual que antes. Cuando quiere decirte algo, prepara primero el mensaje y la voz, y recién entonces aparece. El registro y las capturas vuelven a llegar al buzón en un solo envío."
 }
