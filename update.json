@@ -1,7 +1,7 @@
 {
-  "versionCode": 170,
-  "versionName": "0.93.3",
-  "apkUrl": "wrxdash-0.93.3.apk",
-  "sha256": "6cbc0f7d455240fd6efd6d27679bd3b40542f39dd865d8a77803b6f87d70c6e7",
-  "notes": "Ya no hace falta abrir Spotify a mano: si la radio lo cerró, WRX Dash lo abre un momento y vuelve a tu pantalla. Funciona al encender, con el botón de reproducir, al elegir música y con Claudio."
+  "versionCode": 171,
+  "versionName": "0.93.4",
+  "apkUrl": "wrxdash-0.93.4.apk",
+  "sha256": "6730adbd17b4c4252837ce425ac79dffd922ed67659bd14e1a8dec28ca4af065",
+  "notes": "El registro y las capturas vuelven a llegar al buzón en un solo envío aunque justo se esté mandando el estado del auto: si otro cambio llega antes, se reintenta encima en vez de subir archivo por archivo."
 }
